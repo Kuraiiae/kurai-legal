@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>KURAI APPS | Legal</title>
+<title>KURAI APPS | Legal Center</title>
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -13,47 +13,219 @@ header{position:sticky;top:0;z-index:2;background:#101014f5;border-bottom:1px so
 .bar{max-width:1150px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .brand{font-weight:900;letter-spacing:.18em;color:#fff}
 .brand b{color:#ff3156}
+.langs{display:flex;gap:6px}
+button{border:1px solid #44404a;background:#18171d;color:#ddd;padding:9px 15px;border-radius:6px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{border-color:#ff3156;background:#30111c;color:#fff}
 main{max-width:1150px;margin:auto;padding:45px 24px 60px}
 .hero{padding:35px;border:1px solid #38242c;background:radial-gradient(ellipse at 90% 0%,#36101e,transparent 65%),#121116;border-radius:16px;margin-bottom:24px}
 .eyebrow{color:#ff5572;font-size:12px;font-weight:700;letter-spacing:.22em}
 h1{font-size:clamp(30px,5vw,54px);line-height:1.12;margin:14px 0}
 p{margin:0;color:#c3c2cc}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+h2.sec{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#8f8b99;margin:38px 0 14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
 .card{display:block;padding:26px;border:1px solid #2d2932;border-radius:12px;background:#131217;text-decoration:none;color:inherit;transition:border-color .18s,background .18s}
 .card:hover{border-color:#ff3156;background:#1a1218}
-.card h2{font-size:21px;color:#fafafa;margin:0 0 8px}
-.card p{font-size:14px;color:#a9a6b4}
-.notice{border-left:3px solid #ff3156;background:#21151c;padding:15px;margin:20px 0;color:#f1c9d2}
+.card h3{font-size:20px;color:#fafafa;margin:0 0 8px}
+.card p{font-size:14px;color:#a9a6b4;margin:0}
+.card .tag{display:inline-block;margin-top:12px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#ff8fa3;border:1px solid #4a2733;border-radius:999px;padding:3px 10px}
+.notice{border-left:3px solid #ff3156;background:#21151c;padding:15px;margin:22px 0;color:#f1c9d2}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.kv{background:#0f0e13;border:1px solid #26232b;border-radius:9px;padding:14px}
+.kv b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8f8b99;margin-bottom:5px}
+.kv code{font-size:13px;color:#ff9fb1;word-break:break-all}
 footer{border-top:1px solid #302c34;padding:25px;text-align:center;color:#a09ca9;font-size:13px}
 a{color:#ff718a}
-a:focus-visible{outline:2px solid #ff718a;outline-offset:3px}
-@media(max-width:760px){main{padding:22px 15px}.hero{padding:23px}}
+a:focus-visible,button:focus-visible{outline:2px solid #ff718a;outline-offset:3px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:22px 15px}.hero{padding:23px}.cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="bar"><div class="brand">KURAI <b>APPS</b> / LEGAL</div></div></header>
+<header><div class="bar">
+  <div class="brand">KURAI <b>APPS</b> / LEGAL CENTER</div>
+  <div class="langs" aria-label="Language">
+    <button data-lang="tr" aria-pressed="true">TR</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+    <button data-lang="ru" aria-pressed="false">RU</button>
+  </div>
+</div></header>
+
 <main>
-  <div class="hero">
-    <div class="eyebrow">KURAI / LEGAL CENTER</div>
-    <h1>Hukuki Belgeler</h1>
-    <p>Web sitesi · Manager · Discord · Telegram · WhatsApp</p>
+  <!-- TR -->
+  <div data-language="tr" lang="tr">
+    <div class="hero">
+      <div class="eyebrow">KURAI / LEGAL CENTER</div>
+      <h1>Hukuki Belgeler</h1>
+      <p>Web sitesi · Manager · Discord · Telegram · WhatsApp · Google · Facebook</p>
+    </div>
+
+    <h2 class="sec">Belgeler</h2>
+    <div class="cards">
+      <a class="card" href="privacy-policy.html">
+        <h3>Gizlilik Politikası</h3>
+        <p>Hangi verilerin işlendiği, neden toplandığı, ne kadar saklandığı ve haklarınız.</p>
+        <span class="tag">Privacy Policy</span>
+      </a>
+      <a class="card" href="terms-of-service.html">
+        <h3>Kullanım Koşulları</h3>
+        <p>Hesap, yazılım lisansı, abonelik, ödeme, iptal ve iade koşulları.</p>
+        <span class="tag">Terms of Service</span>
+      </a>
+      <a class="card" href="delete-account.html">
+        <h3>Hesabı Sil</h3>
+        <p>Hesabınızı ve tüm bağlı verilerinizi kalıcı olarak silme adımları.</p>
+        <span class="tag">Delete Account</span>
+      </a>
+      <a class="card" href="user-data-deletion.html">
+        <h3>Kullanıcı Verilerinin Silinmesi</h3>
+        <p>Meta / Facebook Login beyanı: silme talimatları ve callback adresi.</p>
+        <span class="tag">User Data Deletion</span>
+      </a>
+    </div>
+
+    <h2 class="sec">Meta / Facebook Login</h2>
+    <div class="grid2">
+      <div class="kv"><b>Data deletion instructions URL</b><code>https://kurai-meta.vercel.app/user-data-deletion.html</code></div>
+      <div class="kv"><b>Data deletion callback URL</b><code>https://kurai-meta.vercel.app/api/auth/deletion/callback</code></div>
+      <div class="kv"><b>Privacy Policy URL</b><code>https://kuraiiae.github.io/kurai-legal/privacy-policy.html</code></div>
+      <div class="kv"><b>Terms of Service URL</b><code>https://kuraiiae.github.io/kurai-legal/terms-of-service.html</code></div>
+    </div>
+
+    <h2 class="sec">Google OAuth</h2>
+    <div class="grid2">
+      <div class="kv"><b>Destek e-postası</b><code>support@kuraiapps.qd.je</code></div>
+      <div class="kv"><b>Privacy Policy URL</b><code>https://kuraiiae.github.io/kurai-legal/privacy-policy.html</code></div>
+      <div class="kv"><b>Terms of Service URL</b><code>https://kuraiiae.github.io/kurai-legal/terms-of-service.html</code></div>
+      <div class="kv"><b>Callback</b><code>https://kurai-meta.vercel.app/api/auth/callback/google</code></div>
+    </div>
+
+    <div class="notice">
+      Bu belgeler KURAI APPS web sitesinde yayınlanır ve site bu depodan otomatik olarak çekilir.
+    </div>
   </div>
 
-  <div class="cards">
-    <a class="card" href="privacy-policy.html">
-      <h2>Gizlilik Politikası</h2>
-      <p>Hangi verilerin işlendiği, neden toplandığı, ne kadar saklandığı ve haklarınız.</p>
-    </a>
-    <a class="card" href="terms-of-service.html">
-      <h2>Kullanım Koşulları</h2>
-      <p>Hesap, yazılım lisansı, abonelik, ödeme, iptal ve iade koşulları.</p>
-    </a>
+  <!-- EN -->
+  <div data-language="en" lang="en" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / LEGAL CENTER</div>
+      <h1>Legal Documents</h1>
+      <p>Website · Manager · Discord · Telegram · WhatsApp · Google · Facebook</p>
+    </div>
+
+    <h2 class="sec">Documents</h2>
+    <div class="cards">
+      <a class="card" href="privacy-policy.html?lang=en">
+        <h3>Privacy Policy</h3>
+        <p>What data is processed, why it is collected, how long it is kept and your rights.</p>
+        <span class="tag">Privacy Policy</span>
+      </a>
+      <a class="card" href="terms-of-service.html?lang=en">
+        <h3>Terms of Service</h3>
+        <p>Account, software licence, subscription, payment, cancellation and refund terms.</p>
+        <span class="tag">Terms of Service</span>
+      </a>
+      <a class="card" href="delete-account.html?lang=en">
+        <h3>Delete Account</h3>
+        <p>Steps to permanently delete your account and all linked data.</p>
+        <span class="tag">Delete Account</span>
+      </a>
+      <a class="card" href="user-data-deletion.html?lang=en">
+        <h3>User Data Deletion</h3>
+        <p>Meta / Facebook Login declaration: deletion instructions and callback URL.</p>
+        <span class="tag">User Data Deletion</span>
+      </a>
+    </div>
+
+    <h2 class="sec">Meta / Facebook Login</h2>
+    <div class="grid2">
+      <div class="kv"><b>Data deletion instructions URL</b><code>https://kurai-meta.vercel.app/user-data-deletion.html</code></div>
+      <div class="kv"><b>Data deletion callback URL</b><code>https://kurai-meta.vercel.app/api/auth/deletion/callback</code></div>
+      <div class="kv"><b>Privacy Policy URL</b><code>https://kuraiiae.github.io/kurai-legal/privacy-policy.html</code></div>
+      <div class="kv"><b>Terms of Service URL</b><code>https://kuraiiae.github.io/kurai-legal/terms-of-service.html</code></div>
+    </div>
+
+    <h2 class="sec">Google OAuth</h2>
+    <div class="grid2">
+      <div class="kv"><b>Support e-mail</b><code>support@kuraiapps.qd.je</code></div>
+      <div class="kv"><b>Privacy Policy URL</b><code>https://kuraiiae.github.io/kurai-legal/privacy-policy.html</code></div>
+      <div class="kv"><b>Terms of Service URL</b><code>https://kuraiiae.github.io/kurai-legal/terms-of-service.html</code></div>
+      <div class="kv"><b>Callback</b><code>https://kurai-meta.vercel.app/api/auth/callback/google</code></div>
+    </div>
+
+    <div class="notice">
+      These documents are published on the KURAI APPS website and the site pulls them automatically from this repository.
+    </div>
   </div>
 
-  <div class="notice">
-    Bu belgeler KURAI APPS web sitesinde yayınlanır ve site bu depodan otomatik olarak çekilir.
+  <!-- RU -->
+  <div data-language="ru" lang="ru" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / LEGAL CENTER</div>
+      <h1>Юридические документы</h1>
+      <p>Сайт · Manager · Discord · Telegram · WhatsApp · Google · Facebook</p>
+    </div>
+
+    <h2 class="sec">Документы</h2>
+    <div class="cards">
+      <a class="card" href="privacy-policy.html?lang=ru">
+        <h3>Политика конфиденциальности</h3>
+        <p>Какие данные обрабатываются, зачем собираются, сколько хранятся и ваши права.</p>
+        <span class="tag">Privacy Policy</span>
+      </a>
+      <a class="card" href="terms-of-service.html?lang=ru">
+        <h3>Условия использования</h3>
+        <p>Аккаунт, лицензия, подписка, оплата, отмена и возврат.</p>
+        <span class="tag">Terms of Service</span>
+      </a>
+      <a class="card" href="delete-account.html?lang=ru">
+        <h3>Удаление аккаунта</h3>
+        <p>Шаги для полного удаления аккаунта и связанных данных.</p>
+        <span class="tag">Delete Account</span>
+      </a>
+      <a class="card" href="user-data-deletion.html?lang=ru">
+        <h3>Удаление данных пользователя</h3>
+        <p>Декларация Meta / Facebook Login: инструкции и callback URL.</p>
+        <span class="tag">User Data Deletion</span>
+      </a>
+    </div>
+
+    <h2 class="sec">Meta / Facebook Login</h2>
+    <div class="grid2">
+      <div class="kv"><b>Data deletion instructions URL</b><code>https://kurai-meta.vercel.app/user-data-deletion.html</code></div>
+      <div class="kv"><b>Data deletion callback URL</b><code>https://kurai-meta.vercel.app/api/auth/deletion/callback</code></div>
+      <div class="kv"><b>Privacy Policy URL</b><code>https://kuraiiae.github.io/kurai-legal/privacy-policy.html</code></div>
+      <div class="kv"><b>Terms of Service URL</b><code>https://kuraiiae.github.io/kurai-legal/terms-of-service.html</code></div>
+    </div>
+
+    <h2 class="sec">Google OAuth</h2>
+    <div class="grid2">
+      <div class="kv"><b>Поддержка</b><code>support@kuraiapps.qd.je</code></div>
+      <div class="kv"><b>Privacy Policy URL</b><code>https://kuraiiae.github.io/kurai-legal/privacy-policy.html</code></div>
+      <div class="kv"><b>Terms of Service URL</b><code>https://kuraiiae.github.io/kurai-legal/terms-of-service.html</code></div>
+      <div class="kv"><b>Callback</b><code>https://kurai-meta.vercel.app/api/auth/callback/google</code></div>
+    </div>
+
+    <div class="notice">
+      Эти документы публикуются на сайте KURAI APPS, и сайт автоматически получает их из этого репозитория.
+    </div>
   </div>
 </main>
-<footer>© 2026 KURAI APPS · Tüm hakları saklıdır.</footer>
+
+<footer>© 2026 KURAI APPS · <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a></footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-lang]');
+  var blocks = document.querySelectorAll('[data-language]');
+  function set(lang){
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+    blocks.forEach(function(bl){ bl.hidden = bl.getAttribute('data-language') !== lang; });
+    document.documentElement.lang = lang;
+  }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-lang')); }); });
+  var q = new URLSearchParams(location.search).get('lang');
+  set(q === 'en' || q === 'ru' ? q : 'tr');
+})();
+</script>
 </body>
 </html>
