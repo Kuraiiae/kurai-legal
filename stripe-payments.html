@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KURAI APPS | Stripe & Ödeme</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#09090c;color:#e6e6eb;font:16px/1.75 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#101014f5;border-bottom:1px solid #353039;backdrop-filter:blur(12px)}
+.bar{max-width:980px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.18em;color:#fff}
+.brand b{color:#ff3156}
+.langs{display:flex;gap:6px}
+button{border:1px solid #44404a;background:#18171d;color:#ddd;padding:9px 15px;border-radius:6px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{border-color:#ff3156;background:#30111c;color:#fff}
+main{max-width:980px;margin:auto;padding:40px 24px 60px}
+.hero{padding:32px;border:1px solid #38242c;background:radial-gradient(ellipse at 90% 0%,#36101e,transparent 65%),#121116;border-radius:16px;margin-bottom:22px}
+.eyebrow{color:#ff5572;font-size:12px;font-weight:700;letter-spacing:.22em}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.14;margin:12px 0}
+h2{font-size:19px;color:#fafafa;margin:0 0 10px}
+h3{font-size:16px;color:#fff;margin:0 0 8px}
+p{margin:0 0 12px;color:#c3c2cc}
+section{background:#131217;border:1px solid #2d2932;border-radius:12px;padding:24px;margin-bottom:14px}
+.notice{border-left:3px solid #ff3156;background:#21151c;padding:15px;margin:18px 0;color:#f1c9d2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:#0f0e13;border:1px solid #26232b;border-radius:10px;padding:18px}
+code{background:#1a1820;border:1px solid #2d2a33;border-radius:5px;padding:2px 7px;color:#ff9fb1;font-size:0.86em;word-break:break-all}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid #26232b;font-size:0.92em}
+th{color:#8f8b99;font-size:0.78em;letter-spacing:.08em;text-transform:uppercase}
+a{color:#ff718a}
+a:focus-visible,button:focus-visible{outline:2px solid #ff718a;outline-offset:3px}
+footer{border-top:1px solid #302c34;padding:25px;text-align:center;color:#a09ca9;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:22px 15px}.hero{padding:23px}section{padding:19px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand">KURAI <b>APPS</b> / STRIPE & ÖDEME</div>
+  <div class="langs" aria-label="Language">
+    <button data-lang="tr" aria-pressed="true">TR</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+    <button data-lang="ru" aria-pressed="false">RU</button>
+  </div>
+</div></header>
+
+<main>
+  <!-- TR -->
+  <div data-language="tr" lang="tr">
+    <div class="hero">
+      <div class="eyebrow">KURAI / STRIPE & ÖDEME</div>
+      <h1>Ödeme ve Abonelik Politikası</h1>
+      <p>Stripe üzerinden işlenen ödemeler, abonelikler, iadeler ve iptaller için geçerli koşullar.</p>
+    </div>
+
+    <section>
+      <h2>İşletme Bilgileri</h2>
+      <table>
+        <tbody>
+          <tr><th>İşletme Adı</th><td>KURAI APPS (Kurai Teknoloji)</td></tr>
+          <tr><th>Web Sitesi</th><td><a href="https://kurai-meta.vercel.app">https://kurai-meta.vercel.app</a></td></tr>
+          <tr><th>Destek E-postası</th><td><a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a></td></tr>
+          <tr><th>Ödeme Sağlayıcı</th><td>Stripe, Inc.</td></tr>
+          <tr><th>Para Birimi</th><td>TRY (Türk Lirası)</td></tr>
+          <tr><th>Ülke</th><td>Türkiye</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Ödeme Koşulları</h2>
+      <p>Tüm ödemeler Stripe altyapısı üzerinden güvenli şekilde işlenir. Kredi kartı bilgileri KURAI sunucularında saklanmaz; ödeme işlemi Stripe'ın PCI-DSS uyumlu sayfası üzerinden gerçekleştirilir.</p>
+      <p>Abonelikler aylık veya yıllık olarak yenilenir. Yenileme tarihinden 7 gün önce e-posta ile bilgilendirme yapılır.</p>
+    </section>
+
+    <section>
+      <h2>İptal ve İade</h2>
+      <p>Aboneliğinizi istediğiniz zaman iptal edebilirsiniz. İptal edilen abonelik, mevcut dönem sonuna kadar geçerli kalır ve dönem sonunda yenilenmez.</p>
+      <p>İade talepleri satın alma tarihinden itibaren 14 gün içinde yapılabilir. İade onaylandığında ödeme aynı yöntemle geri yatırılır ve abonelik erişimi sona erer.</p>
+      <p>İade talebi için: <a href="mailto:billing@kuraiapps.qd.je">billing@kuraiapps.qd.je</a></p>
+    </section>
+
+    <section>
+      <h2>Abonelik Modeli</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>KURAI FREE</h3>
+          <p>Ücretsiz uygulamalar. Kayıt gerektirir.</p>
+        </div>
+        <div class="card">
+          <h3>KURAI SINGLE</h3>
+          <p>Tek premium uygulama aboneliği.</p>
+        </div>
+        <div class="card">
+          <h3>KURAI ALL ACCESS</h3>
+          <p>Pakete dahil tüm premium uygulamalar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Gizlilik</h2>
+      <p>Ödeme verileri Stripe tarafından işlenir. KURAI yalnızca işlem sonucunu (başarılı/başarısız) ve abonelik durumunu saklar.</p>
+      <p>Gizlilik Politikası: <a href="privacy-policy.html">privacy-policy.html</a></p>
+      <p>Kullanım Koşulları: <a href="terms-of-service.html">terms-of-service.html</a></p>
+    </section>
+
+    <div class="notice">
+      Ödeme desteği: <a href="mailto:billing@kuraiapps.qd.je">billing@kuraiapps.qd.je</a>
+    </div>
+  </div>
+
+  <!-- EN -->
+  <div data-language="en" lang="en" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / STRIPE & PAYMENTS</div>
+      <h1>Payment and Subscription Policy</h1>
+      <p>Terms for payments, subscriptions, refunds and cancellations processed via Stripe.</p>
+    </div>
+
+    <section>
+      <h2>Business Information</h2>
+      <table>
+        <tbody>
+          <tr><th>Business Name</th><td>KURAI APPS (Kurai Teknoloji)</td></tr>
+          <tr><th>Website</th><td><a href="https://kurai-meta.vercel.app">https://kurai-meta.vercel.app</a></td></tr>
+          <tr><th>Support Email</th><td><a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a></td></tr>
+          <tr><th>Payment Provider</th><td>Stripe, Inc.</td></tr>
+          <tr><th>Currency</th><td>TRY (Turkish Lira)</td></tr>
+          <tr><th>Country</th><td>Türkiye</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Payment Terms</h2>
+      <p>All payments are processed securely via Stripe. Card details are never stored on KURAI servers; payment is completed on Stripe's PCI-DSS compliant page.</p>
+      <p>Subscriptions renew monthly or yearly. A reminder email is sent 7 days before renewal.</p>
+    </section>
+
+    <section>
+      <h2>Cancellation and Refunds</h2>
+      <p>You may cancel at any time. Cancelled subscriptions remain active until the end of the current period and do not renew.</p>
+      <p>Refund requests can be made within 14 days of purchase. Approved refunds are returned via the original payment method and subscription access is revoked.</p>
+      <p>Refund requests: <a href="mailto:billing@kuraiapps.qd.je">billing@kuraiapps.qd.je</a></p>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>Payment data is processed by Stripe. KURAI stores only the transaction result and subscription status.</p>
+      <p>Privacy Policy: <a href="privacy-policy.html?lang=en">privacy-policy.html</a></p>
+      <p>Terms of Service: <a href="terms-of-service.html?lang=en">terms-of-service.html</a></p>
+    </section>
+
+    <div class="notice">
+      Payment support: <a href="mailto:billing@kuraiapps.qd.je">billing@kuraiapps.qd.je</a>
+    </div>
+  </div>
+
+  <!-- RU -->
+  <div data-language="ru" lang="ru" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / STRIPE & ПЛАТЕЖИ</div>
+      <h1>Политика платежей и подписок</h1>
+      <p>Условия для платежей, подписок, возвратов и отмен, обрабатываемых через Stripe.</p>
+    </div>
+
+    <section>
+      <h2>Бизнес-информация</h2>
+      <table>
+        <tbody>
+          <tr><th>Название</th><td>KURAI APPS (Kurai Teknoloji)</td></tr>
+          <tr><th>Сайт</th><td><a href="https://kurai-meta.vercel.app">https://kurai-meta.vercel.app</a></td></tr>
+          <tr><th>Поддержка</th><td><a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a></td></tr>
+          <tr><th>Провайдер</th><td>Stripe, Inc.</td></tr>
+          <tr><th>Валюта</th><td>TRY (Турецкая лира)</td></tr>
+          <tr><th>Страна</th><td>Турция</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Условия оплаты</h2>
+      <p>Все платежи обрабатываются через Stripe. Данные карты не хранятся на серверах KURAI; оплата происходит на PCI-DSS совместимой странице Stripe.</p>
+      <p>Подписки продлеваются ежемесячно или ежегодно. Напоминание отправляется за 7 дней до продления.</p>
+    </section>
+
+    <section>
+      <h2>Отмена и возврат</h2>
+      <p>Вы можете отменить подписку в любой момент. Отменённая подписка действует до конца текущего периода и не продлевается.</p>
+      <p>Запросы на возврат принимаются в течение 14 дней с момента покупки. Возврат производится тем же методом оплаты, доступ к подписке прекращается.</p>
+      <p>Возврат: <a href="mailto:billing@kuraiapps.qd.je">billing@kuraiapps.qd.je</a></p>
+    </section>
+
+    <section>
+      <h2>Конфиденциальность</h2>
+      <p>Платёжные данные обрабатываются Stripe. KURAI хранит только результат транзакции и статус подписки.</p>
+      <p>Политика: <a href="privacy-policy.html?lang=ru">privacy-policy.html</a></p>
+      <p>Условия: <a href="terms-of-service.html?lang=ru">terms-of-service.html</a></p>
+    </div>
+
+    <div class="notice">
+      Поддержка: <a href="mailto:billing@kuraiapps.qd.je">billing@kuraiapps.qd.je</a>
+    </div>
+  </div>
+</main>
+
+<footer>© 2026 KURAI APPS · <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a></footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-lang]');
+  var blocks = document.querySelectorAll('[data-language]');
+  function set(lang){
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+    blocks.forEach(function(bl){ bl.hidden = bl.getAttribute('data-language') !== lang; });
+    document.documentElement.lang = lang;
+  }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-lang')); }); });
+  var q = new URLSearchParams(location.search).get('lang');
+  set(q === 'en' || q === 'ru' ? q : 'tr');
+})();
+</script>
+</body>
+</html>
