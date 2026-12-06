@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KURAI APPS | Hesabı Sil</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#09090c;color:#e6e6eb;font:16px/1.75 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#101014f5;border-bottom:1px solid #353039;backdrop-filter:blur(12px)}
+.bar{max-width:900px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.18em;color:#fff}
+.brand b{color:#ff3156}
+.langs{display:flex;gap:6px}
+button,a.tab{border:1px solid #44404a;background:#18171d;color:#ddd;padding:9px 15px;border-radius:6px;font:inherit;cursor:pointer;text-decoration:none}
+button[aria-pressed=true],a.tab:hover{border-color:#ff3156;background:#30111c;color:#fff}
+main{max-width:900px;margin:auto;padding:40px 24px 60px}
+.hero{padding:32px;border:1px solid #38242c;background:radial-gradient(ellipse at 90% 0%,#36101e,transparent 65%),#121116;border-radius:16px;margin-bottom:22px}
+.eyebrow{color:#ff5572;font-size:12px;font-weight:700;letter-spacing:.22em}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.14;margin:12px 0}
+h2{font-size:19px;color:#fafafa;margin:0 0 10px}
+p{margin:0 0 12px;color:#c3c2cc}
+section{background:#131217;border:1px solid #2d2932;border-radius:12px;padding:24px;margin-bottom:14px}
+.notice{border-left:3px solid #ff3156;background:#21151c;padding:15px;margin:18px 0;color:#f1c9d2}
+ol{padding-left:22px;margin:0;color:#c3c2cc}
+li{margin-bottom:8px}
+a{color:#ff718a}
+footer{border-top:1px solid #302c34;padding:25px;text-align:center;color:#a09ca9;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:22px 15px}.hero{padding:23px}section{padding:19px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand">KURAI <b>APPS</b> / LEGAL</div>
+  <div class="langs" aria-label="Language">
+    <button data-lang="tr" aria-pressed="true">TR</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+    <button data-lang="ru" aria-pressed="false">RU</button>
+  </div>
+</div></header>
+
+<main>
+  <div data-language="tr" lang="tr">
+    <div class="hero">
+      <div class="eyebrow">KURAI / HESAP SİLME</div>
+      <h1>Hesabınızı Tamamen Silin</h1>
+      <p>KURAI APPS web sitesi ve KURAI Manager için hesap silme hakkı.</p>
+    </div>
+
+    <section>
+      <h2>Silme işlemi nasıl yapılır</h2>
+      <ol>
+        <li>KURAI APPS web sitesinde hesabınıza giriş yapın.</li>
+        <li>Sayfanın en altındaki <strong>“Hesabı Tamamen Sil”</strong> bölümüne gidin.</li>
+        <li><strong>“Hesabı Tamamen Sil”</strong> düğmesine basın ve onaylayın.</li>
+        <li>İşlem tamamlandığında hesabınız ve bağlı verileriniz kalıcı olarak kaldırılır.</li>
+      </ol>
+      <p>Doğrudan bağlantı: <a href="/account?tab=delete">Hesabı Sil</a></p>
+    </section>
+
+    <section>
+      <h2>Silinen veriler</h2>
+      <p>Hesap kaydı, bağlı kimlikler (Google, Facebook, Discord, Telegram, WhatsApp), KURAI Manager cihaz oturumları ve topluluk profiliniz silinir. Bu işlem geri alınamaz.</p>
+    </section>
+
+    <div class="notice">
+      Meta / Facebook Login beyanı için: kullanıcı verisi silme isteği bu sayfa üzerinden işlenir.
+    </div>
+  </div>
+
+  <div data-language="en" lang="en" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / ACCOUNT DELETION</div>
+      <h1>Delete Your Account Completely</h1>
+      <p>Account deletion rights for the KURAI APPS website and KURAI Manager.</p>
+    </div>
+
+    <section>
+      <h2>How to delete</h2>
+      <ol>
+        <li>Sign in to your account on the KURAI APPS website.</li>
+        <li>Scroll to the <strong>“Delete Account Completely”</strong> section at the bottom.</li>
+        <li>Press <strong>“Delete Account Completely”</strong> and confirm.</li>
+        <li>Your account and linked data are permanently removed.</li>
+      </ol>
+      <p>Direct link: <a href="/account?tab=delete">Delete Account</a></p>
+    </section>
+
+    <section>
+      <h2>What is deleted</h2>
+      <p>Your account record, linked identities (Google, Facebook, Discord, Telegram, WhatsApp), KURAI Manager device sessions and community profile are deleted. This cannot be undone.</p>
+    </section>
+
+    <div class="notice">
+      For the Meta / Facebook Login declaration: user data deletion requests are handled through this page.
+    </div>
+  </div>
+
+  <div data-language="ru" lang="ru" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / УДАЛЕНИЕ АККАУНТА</div>
+      <h1>Полностью удалите аккаунт</h1>
+      <p>Право на удаление аккаунта для сайта KURAI APPS и KURAI Manager.</p>
+    </div>
+
+    <section>
+      <h2>Как удалить</h2>
+      <ol>
+        <li>Войдите в аккаунт на сайте KURAI APPS.</li>
+        <li>Перейдите в раздел <strong>«Полное удаление аккаунта»</strong> внизу страницы.</li>
+        <li>Нажмите <strong>«Удалить аккаунт полностью»</strong> и подтвердите.</li>
+        <li>Аккаунт и связанные данные будут удалены безвозвратно.</li>
+      </ol>
+      <p>Прямая ссылка: <a href="/account?tab=delete">Удалить аккаунт</a></p>
+    </section>
+
+    <section>
+      <h2>Что удаляется</h2>
+      <p>Запись аккаунта, связанные идентификаторы (Google, Facebook, Discord, Telegram, WhatsApp), сеансы KURAI Manager и профиль сообщества. Отменить это действие нельзя.</p>
+    </section>
+
+    <div class="notice">
+      Для декларации Meta / Facebook Login: запросы на удаление данных пользователя обрабатываются через эту страницу.
+    </div>
+  </div>
+</main>
+
+<footer>© 2026 KURAI APPS · Tüm hakları saklıdır.</footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-lang]');
+  var blocks = document.querySelectorAll('[data-language]');
+  function set(lang){
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+    blocks.forEach(function(bl){ bl.hidden = bl.getAttribute('data-language') !== lang; });
+    document.documentElement.lang = lang;
+  }
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){ set(b.getAttribute('data-lang')); });
+  });
+  var q = new URLSearchParams(location.search).get('lang');
+  set(q === 'en' || q === 'ru' ? q : 'tr');
+})();
+</script>
+</body>
+</html>

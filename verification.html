@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KURAI APPS | Verification</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#09090c;color:#e6e6eb;font:16px/1.75 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#101014f5;border-bottom:1px solid #353039;backdrop-filter:blur(12px)}
+.bar{max-width:980px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.18em;color:#fff}
+.brand b{color:#ff3156}
+.langs{display:flex;gap:6px}
+button{border:1px solid #44404a;background:#18171d;color:#ddd;padding:9px 15px;border-radius:6px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{border-color:#ff3156;background:#30111c;color:#fff}
+main{max-width:980px;margin:auto;padding:40px 24px 60px}
+.hero{padding:32px;border:1px solid #38242c;background:radial-gradient(ellipse at 90% 0%,#36101e,transparent 65%),#121116;border-radius:16px;margin-bottom:22px}
+.eyebrow{color:#ff5572;font-size:12px;font-weight:700;letter-spacing:.22em}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.14;margin:12px 0}
+h2{font-size:19px;color:#fafafa;margin:0 0 10px}
+h3{font-size:16px;color:#fff;margin:0 0 8px}
+p{margin:0 0 12px;color:#c3c2cc}
+section{background:#131217;border:1px solid #2d2932;border-radius:12px;padding:24px;margin-bottom:14px}
+.notice{border-left:3px solid #ff3156;background:#21151c;padding:15px;margin:18px 0;color:#f1c9d2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:#0f0e13;border:1px solid #26232b;border-radius:10px;padding:18px}
+code{background:#1a1820;border:1px solid #2d2a33;border-radius:5px;padding:2px 7px;color:#ff9fb1;font-size:0.86em;word-break:break-all}
+pre{background:#0b0a0e;border:1px solid #26232b;border-radius:9px;padding:16px;overflow:auto;color:#d7d4de;font-size:0.85em;line-height:1.6}
+ol{padding-left:22px;margin:0;color:#c3c2cc}
+li{margin-bottom:8px}
+a{color:#ff718a}
+a:focus-visible,button:focus-visible{outline:2px solid #ff718a;outline-offset:3px}
+footer{border-top:1px solid #302c34;padding:25px;text-align:center;color:#a09ca9;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:22px 15px}.hero{padding:23px}section{padding:19px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand">KURAI <b>APPS</b> / VERIFICATION</div>
+  <div class="langs" aria-label="Language">
+    <button data-lang="tr" aria-pressed="true">TR</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+    <button data-lang="ru" aria-pressed="false">RU</button>
+  </div>
+</div></header>
+
+<main>
+  <!-- TR -->
+  <div data-language="tr" lang="tr">
+    <div class="hero">
+      <div class="eyebrow">KURAI / VERIFICATION</div>
+      <h1>Doğrulama Botu</h1>
+      <p>KURAI APPS Telegram doğrulama botu — kurulum, komutlar ve veri işleme.</p>
+    </div>
+
+    <section>
+      <h2>Depolar</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>KURAIverifiy</h3>
+          <p>Ana doğrulama botu deposu.</p>
+          <code>https://github.com/Kuraiiae/KURAIverifiy</code>
+        </div>
+        <div class="card">
+          <h3>KURAIverification</h3>
+          <p>Aynı botun yedek/ayna deposu.</p>
+          <code>https://github.com/Kuraiiae/KURAIverification</code>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Kurulum</h2>
+      <ol>
+        <li>BotFather'dan token alın (<code>/newbot</code>).</li>
+        <li>Telegram'da bir grup oluşturun ve botu admin olarak ekleyin.</li>
+        <li>Grup içinde <code>/link</code> yazarak davet linkini alın.</li>
+        <li>Grup ID'sini <code>@JsonDumpBot</code> ile öğrenin.</li>
+        <li>Ortam değişkenlerini ayarlayın.</li>
+        <li>Docker ile başlatın.</li>
+      </ol>
+      <pre>docker build -t telegram-bot .
+docker-compose up -d
+docker-compose logs -f telegram-bot</pre>
+      <h3>Ortam Değişkenleri</h3>
+      <pre>BOT_TOKEN=123456789:ABC...
+GROUP_CHAT_ID=-1001234567890
+GROUP_INVITE_LINK=https://t.me/your_group</pre>
+    </section>
+
+    <section>
+      <h2>Komutlar</h2>
+      <div class="grid">
+        <div class="card"><h3>/start</h3><p>Hoşgeldin mesajı + UID + grup linki.</p></div>
+        <div class="card"><h3>/verify</h3><p>Grup üyeliğini kontrol eder.</p></div>
+        <div class="card"><h3>/getid</h3><p>Sadece UID gösterir.</p></div>
+        <div class="card"><h3>/help</h3><p>Komut listesi.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Gizlilik</h2>
+      <p>Bot, doğrulama amacıyla aşağıdaki verileri geçici olarak işler:</p>
+      <div class="grid">
+        <div class="card"><h3>Telegram kullanıcı ID</h3><p>Kullanıcıyı tanımlamak için.</p></div>
+        <div class="card"><h3>Grup üyelik durumu</h3><p>Doğrulama kontrolü için.</p></div>
+        <div class="card"><h3>Mesaj içeriği</h3><p>Komut işleme süresince; kalıcı saklanmaz.</p></div>
+      </div>
+      <p>Veriler üçüncü taraflarla paylaşılmaz, satılmaz veya kiralanmaz.</p>
+    </section>
+
+    <section>
+      <h2>Veri Silme</h2>
+      <p>Hesabınızı ve bot verilerinizi silmek için:</p>
+      <ol>
+        <li>KURAI APPS web sitesinde hesabınıza giriş yapın.</li>
+        <li>Sayfanın en altındaki <strong>“Hesabı Tamamen Sil”</strong> bölümüne gidin.</li>
+        <li><strong>“Hesabı Tamamen Sil”</strong> düğmesine basın ve onaylayın.</li>
+      </ol>
+      <p>Doğrudan bağlantı: <a href="delete-account.html">Hesabı Sil</a></p>
+    </section>
+
+    <div class="notice">
+      Sorular için <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>.
+    </div>
+  </div>
+
+  <!-- EN -->
+  <div data-language="en" lang="en" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / VERIFICATION</div>
+      <h1>Verification Bot</h1>
+      <p>KURAI APPS Telegram verification bot — setup, commands and data handling.</p>
+    </div>
+
+    <section>
+      <h2>Repositories</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>KURAIverifiy</h3>
+          <p>Primary verification bot repository.</p>
+          <code>https://github.com/Kuraiiae/KURAIverifiy</code>
+        </div>
+        <div class="card">
+          <h3>KURAIverification</h3>
+          <p>Mirror/backup of the same bot.</p>
+          <code>https://github.com/Kuraiiae/KURAIverification</code>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Setup</h2>
+      <ol>
+        <li>Create a bot with BotFather (<code>/newbot</code>).</li>
+        <li>Create a Telegram group and add the bot as admin.</li>
+        <li>Type <code>/link</code> in the group to get an invite link.</li>
+        <li>Get the group ID via <code>@JsonDumpBot</code>.</li>
+        <li>Set environment variables.</li>
+        <li>Start with Docker.</li>
+      </ol>
+      <pre>docker build -t telegram-bot .
+docker-compose up -d
+docker-compose logs -f telegram-bot</pre>
+      <h3>Environment Variables</h3>
+      <pre>BOT_TOKEN=123456789:ABC...
+GROUP_CHAT_ID=-1001234567890
+GROUP_INVITE_LINK=https://t.me/your_group</pre>
+    </section>
+
+    <section>
+      <h2>Commands</h2>
+      <div class="grid">
+        <div class="card"><h3>/start</h3><p>Welcome message + UID + group link.</p></div>
+        <div class="card"><h3>/verify</h3><p>Checks group membership.</p></div>
+        <div class="card"><h3>/getid</h3><p>Shows only the UID.</p></div>
+        <div class="card"><h3>/help</h3><p>Command list.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>The bot temporarily processes the following data for verification:</p>
+      <div class="grid">
+        <div class="card"><h3>Telegram user ID</h3><p>To identify the user.</p></div>
+        <div class="card"><h3>Group membership status</h3><p>For the verification check.</p></div>
+        <div class="card"><h3>Message content</h3><p>During command processing; not stored permanently.</p></div>
+      </div>
+      <p>Data is not shared with, sold or rented to third parties.</p>
+    </section>
+
+    <section>
+      <h2>Data Deletion</h2>
+      <p>To delete your account and bot data:</p>
+      <ol>
+        <li>Sign in to your KURAI APPS account.</li>
+        <li>Scroll to the <strong>“Delete Account Completely”</strong> section.</li>
+        <li>Press <strong>“Delete Account Completely”</strong> and confirm.</li>
+      </ol>
+      <p>Direct link: <a href="delete-account.html?lang=en">Delete Account</a></p>
+    </section>
+
+    <div class="notice">
+      Questions: <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>.
+    </div>
+  </div>
+
+  <!-- RU -->
+  <div data-language="ru" lang="ru" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / VERIFICATION</div>
+      <h1>Бот верификации</h1>
+      <p>Telegram-бот верификации KURAI APPS — установка, команды и обработка данных.</p>
+    </div>
+
+    <section>
+      <h2>Репозитории</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>KURAIverifiy</h3>
+          <p>Основной репозиторий бота.</p>
+          <code>https://github.com/Kuraiiae/KURAIverifiy</code>
+        </div>
+        <div class="card">
+          <h3>KURAIverification</h3>
+          <p>Зеркало/резервная копия.</p>
+          <code>https://github.com/Kuraiiae/KURAIverification</code>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Установка</h2>
+      <ol>
+        <li>Создайте бота через BotFather (<code>/newbot</code>).</li>
+        <li>Создайте группу Telegram и добавьте бота как администратора.</li>
+        <li>Напишите <code>/link</code> в группе, чтобы получить ссылку.</li>
+        <li>Получите ID группы через <code>@JsonDumpBot</code>.</li>
+        <li>Задайте переменные окружения.</li>
+        <li>Запустите через Docker.</li>
+      </ol>
+      <pre>docker build -t telegram-bot .
+docker-compose up -d
+docker-compose logs -f telegram-bot</pre>
+      <h3>Переменные окружения</h3>
+      <pre>BOT_TOKEN=123456789:ABC...
+GROUP_CHAT_ID=-1001234567890
+GROUP_INVITE_LINK=https://t.me/your_group</pre>
+    </section>
+
+    <section>
+      <h2>Команды</h2>
+      <div class="grid">
+        <div class="card"><h3>/start</h3><p>Приветствие + UID + ссылка на группу.</p></div>
+        <div class="card"><h3>/verify</h3><p>Проверяет членство в группе.</p></div>
+        <div class="card"><h3>/getid</h3><p>Показывает только UID.</p></div>
+        <div class="card"><h3>/help</h3><p>Список команд.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Конфиденциальность</h2>
+      <p>Бот временно обрабатывает следующие данные для верификации:</p>
+      <div class="grid">
+        <div class="card"><h3>Telegram user ID</h3><p>Для идентификации пользователя.</p></div>
+        <div class="card"><h3>Статус членства в группе</h3><p>Для проверки.</p></div>
+        <div class="card"><h3>Содержимое сообщений</h3><p>Во время обработки; постоянно не хранится.</p></div>
+      </div>
+      <p>Данные не передаются, не продаются и не сдаются в аренду третьим лицам.</p>
+    </section>
+
+    <section>
+      <h2>Удаление данных</h2>
+      <p>Чтобы удалить аккаунт и данные бота:</p>
+      <ol>
+        <li>Войдите в аккаунт KURAI APPS.</li>
+        <li>Перейдите в раздел <strong>«Полное удаление аккаунта»</strong>.</li>
+        <li>Нажмите <strong>«Удалить аккаунт полностью»</strong> и подтвердите.</li>
+      </ol>
+      <p>Прямая ссылка: <a href="delete-account.html?lang=ru">Удалить аккаунт</a></p>
+    </section>
+
+    <div class="notice">
+      Вопросы: <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>.
+    </div>
+  </div>
+</main>
+
+<footer>© 2026 KURAI APPS · <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a></footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-lang]');
+  var blocks = document.querySelectorAll('[data-language]');
+  function set(lang){
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+    blocks.forEach(function(bl){ bl.hidden = bl.getAttribute('data-language') !== lang; });
+    document.documentElement.lang = lang;
+  }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-lang')); }); });
+  var q = new URLSearchParams(location.search).get('lang');
+  set(q === 'en' || q === 'ru' ? q : 'tr');
+})();
+</script>
+</body>
+</html>

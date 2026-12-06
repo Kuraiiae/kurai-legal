@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KURAI APPS | Discord Bot</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#09090c;color:#e6e6eb;font:16px/1.75 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#101014f5;border-bottom:1px solid #353039;backdrop-filter:blur(12px)}
+.bar{max-width:900px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.18em;color:#fff}
+.brand b{color:#ff3156}
+.langs{display:flex;gap:6px}
+button{border:1px solid #44404a;background:#18171d;color:#ddd;padding:9px 15px;border-radius:6px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{border-color:#ff3156;background:#30111c;color:#fff}
+main{max-width:900px;margin:auto;padding:40px 24px 60px}
+.hero{padding:32px;border:1px solid #38242c;background:radial-gradient(ellipse at 90% 0%,#36101e,transparent 65%),#121116;border-radius:16px;margin-bottom:22px}
+.eyebrow{color:#ff5572;font-size:12px;font-weight:700;letter-spacing:.22em}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.14;margin:12px 0}
+h2{font-size:19px;color:#fafafa;margin:0 0 10px}
+p{margin:0 0 12px;color:#c3c2cc}
+section{background:#131217;border:1px solid #2d2932;border-radius:12px;padding:24px;margin-bottom:14px}
+.notice{border-left:3px solid #ff3156;background:#21151c;padding:15px;margin:18px 0;color:#f1c9d2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:#0f0e13;border:1px solid #26232b;border-radius:10px;padding:18px}
+.card h3{font-size:15px;color:#fff;margin:0 0 8px}
+code{background:#1a1820;border:1px solid #2d2a33;border-radius:5px;padding:2px 7px;color:#ff9fb1;font-size:0.86em;word-break:break-all}
+ol{padding-left:22px;margin:0;color:#c3c2cc}
+li{margin-bottom:8px}
+a{color:#ff718a}
+a:focus-visible,button:focus-visible{outline:2px solid #ff718a;outline-offset:3px}
+footer{border-top:1px solid #302c34;padding:25px;text-align:center;color:#a09ca9;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:22px 15px}.hero{padding:23px}section{padding:19px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand">KURAI <b>APPS</b> / DISCORD BOT</div>
+  <div class="langs" aria-label="Language">
+    <button data-lang="tr" aria-pressed="true">TR</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+    <button data-lang="ru" aria-pressed="false">RU</button>
+  </div>
+</div></header>
+
+<main>
+  <!-- TR -->
+  <div data-language="tr" lang="tr">
+    <div class="hero">
+      <div class="eyebrow">KURAI / DISCORD BOT</div>
+      <h1>Discord Bot Hizmet Koşulları ve Gizlilik</h1>
+      <p>KURAI APPS Discord botu için geçerli koşullar ve veri işleme açıklaması.</p>
+    </div>
+
+    <section>
+      <h2>Hizmet Koşulları</h2>
+      <p>Bu Discord botunu ("Bot") kullanarak aşağıdaki Hizmet Koşulları'nı okuduğunuzu, anladığınızı ve kabul ettiğinizi beyan etmiş olursunuz. Bu koşulları kabul etmiyorsanız Botu kullanmayınız.</p>
+      <p>Bot, Discord platformu üzerinde çeşitli komutlar ve özellikler sunmak amacıyla geliştirilmiştir. Bot "olduğu gibi" (as is) sunulmaktadır. Botun kesintisiz, hatasız veya her zaman erişilebilir olacağı garanti edilmez.</p>
+      <p>Botu kullanırken Discord'un Topluluk Kuralları'na ve geçerli yasalara uymayı kabul edersiniz. Botu spam, taciz, yasa dışı faaliyetler veya başka kullanıcılara zarar verecek şekilde kullanmak yasaktır.</p>
+    </section>
+
+    <section>
+      <h2>Gizlilik</h2>
+      <p>Bu Discord botu, komutları yerine getirebilmek için aşağıdaki verileri geçici olarak işleyebilir:</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Discord kullanıcı kimliği (User ID)</h3>
+          <p>Komutların doğru kullanıcıya yanıt vermesi için.</p>
+        </div>
+        <div class="card">
+          <h3>Sunucu (Guild) kimliği</h3>
+          <p>Botun hangi sunucuda yapılandırıldığını doğrulamak için.</p>
+        </div>
+        <div class="card">
+          <h3>Kanal kimliği</h3>
+          <p>OTP ve bildirimlerin doğru kanala iletilmesi için.</p>
+        </div>
+        <div class="card">
+          <h3>Komut ve mesaj içeriği</h3>
+          <p>Yalnızca komut işleme süresince, kalıcı saklama yapılmaz.</p>
+        </div>
+      </div>
+      <p style={{ marginTop: 14 }}>Kullanıcı verileri hiçbir üçüncü tarafla paylaşılmaz, satılmaz veya kiralanmaz. Veriler yalnızca Discord API'si üzerinden Botun çalışması için gerekli olduğu ölçüde işlenir.</p>
+    </section>
+
+    <section>
+      <h2>Veri Silme</h2>
+      <p>Bot verilerinizin silinmesini talep etmek için aşağıdaki adımları izleyin:</p>
+      <ol>
+        <li>KURAI APPS web sitesinde hesabınıza giriş yapın.</li>
+        <li>Sayfanın en altındaki <strong>“Hesabı Tamamen Sil”</strong> bölümüne gidin.</li>
+        <li><strong>“Hesabı Tamamen Sil”</strong> düğmesine basın ve onaylayın.</li>
+      </ol>
+      <p>Doğrudan bağlantı: <a href="delete-account.html">Hesabı Sil</a></p>
+    </section>
+
+    <div class="notice">
+      Gizlilik ile ilgili sorularınız için <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a> adresine yazabilirsiniz.
+    </div>
+  </div>
+
+  <!-- EN -->
+  <div data-language="en" lang="en" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / DISCORD BOT</div>
+      <h1>Discord Bot Terms and Privacy</h1>
+      <p>Terms and data processing notice for the KURAI APPS Discord bot.</p>
+    </div>
+
+    <section>
+      <h2>Terms of Service</h2>
+      <p>By using this Discord bot ("Bot") you confirm that you have read, understood and accepted these Terms of Service. If you do not accept them, do not use the Bot.</p>
+      <p>The Bot is designed to provide commands and features on the Discord platform. The Bot is provided "as is". No guarantee is made that the Bot will be uninterrupted, error-free or always available.</p>
+      <p>You agree to follow Discord's Community Guidelines and applicable laws. Using the Bot for spam, harassment, illegal activity or to harm other users is prohibited.</p>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>This Discord bot may temporarily process the following data to carry out commands:</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Discord user ID</h3>
+          <p>To respond to the correct user.</p>
+        </div>
+        <div class="card">
+          <h3>Guild ID</h3>
+          <p>To verify which server the bot is configured on.</p>
+        </div>
+        <div class="card">
+          <h3>Channel ID</h3>
+          <p>To deliver OTP and notifications to the right channel.</p>
+        </div>
+        <div class="card">
+          <h3>Command and message content</h3>
+          <p>Only during command processing; not stored permanently.</p>
+        </div>
+      </div>
+      <p style={{ marginTop: 14 }}>User data is not shared with, sold or rented to any third party. Data is processed only to the extent necessary for the Bot to operate via the Discord API.</p>
+    </section>
+
+    <section>
+      <h2>Data Deletion</h2>
+      <p>To request deletion of your bot data:</p>
+      <ol>
+        <li>Sign in to your KURAI APPS account.</li>
+        <li>Scroll to the <strong>“Delete Account Completely”</strong> section at the bottom.</li>
+        <li>Press <strong>“Delete Account Completely”</strong> and confirm.</li>
+      </ol>
+      <p>Direct link: <a href="delete-account.html?lang=en">Delete Account</a></p>
+    </section>
+
+    <div class="notice">
+      For privacy questions contact <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>.
+    </div>
+  </div>
+
+  <!-- RU -->
+  <div data-language="ru" lang="ru" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / DISCORD BOT</div>
+      <h1>Условия и конфиденциальность Discord-бота</h1>
+      <p>Условия использования и обработки данных для Discord-бота KURAI APPS.</p>
+    </div>
+
+    <section>
+      <h2>Условия использования</h2>
+      <p>Используя этого Discord-бота («Бот»), вы подтверждаете, что прочитали, поняли и приняли настоящие Условия. Если вы их не принимаете, не используйте Бота.</p>
+      <p>Бот предназначен для предоставления команд и функций на платформе Discord. Бот предоставляется «как есть». Не гарантируется бесперебойная работа, отсутствие ошибок или постоянная доступность.</p>
+      <p>Вы соглашаетесь соблюдать Правила сообщества Discord и применимое законодательство. Использование Бота для спама, преследований, незаконной деятельности или причинения вреда другим пользователям запрещено.</p>
+    </section>
+
+    <section>
+      <h2>Конфиденциальность</h2>
+      <p>Для выполнения команд Бот может временно обрабатывать следующие данные:</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Discord user ID</h3>
+          <p>Чтобы ответить нужному пользователю.</p>
+        </div>
+        <div class="card">
+          <h3>Guild ID</h3>
+          <p>Чтобы определить сервер, на котором настроен бот.</p>
+        </div>
+        <div class="card">
+          <h3>Channel ID</h3>
+          <p>Для доставки OTP и уведомлений в нужный канал.</p>
+        </div>
+        <div class="card">
+          <h3>Содержимое команд и сообщений</h3>
+          <p>Только во время обработки; постоянно не хранится.</p>
+        </div>
+      </div>
+      <p style={{ marginTop: 14 }}>Данные пользователей не передаются, не продаются и не сдаются в аренду третьим лицам. Данные обрабатываются только в объёме, необходимом для работы Бота через Discord API.</p>
+    </section>
+
+    <section>
+      <h2>Удаление данных</h2>
+      <p>Чтобы запросить удаление данных бота:</p>
+      <ol>
+        <li>Войдите в аккаунт KURAI APPS.</li>
+        <li>Перейдите в раздел <strong>«Полное удаление аккаунта»</strong> внизу.</li>
+        <li>Нажмите <strong>«Удалить аккаунт полностью»</strong> и подтвердите.</li>
+      </ol>
+      <p>Прямая ссылка: <a href="delete-account.html?lang=ru">Удалить аккаунт</a></p>
+    </section>
+
+    <div class="notice">
+      По вопросам конфиденциальности: <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>.
+    </div>
+  </div>
+</main>
+
+<footer>© 2026 KURAI APPS · <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a></footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-lang]');
+  var blocks = document.querySelectorAll('[data-language]');
+  function set(lang){
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+    blocks.forEach(function(bl){ bl.hidden = bl.getAttribute('data-language') !== lang; });
+    document.documentElement.lang = lang;
+  }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-lang')); }); });
+  var q = new URLSearchParams(location.search).get('lang');
+  set(q === 'en' || q === 'ru' ? q : 'tr');
+})();
+</script>
+</body>
+</html>

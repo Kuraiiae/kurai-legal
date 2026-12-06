@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KURAI APPS | Discord Bot Kullanım</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#09090c;color:#e6e6eb;font:16px/1.75 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#101014f5;border-bottom:1px solid #353039;backdrop-filter:blur(12px)}
+.bar{max-width:980px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.18em;color:#fff}
+.brand b{color:#ff3156}
+.langs{display:flex;gap:6px}
+button{border:1px solid #44404a;background:#18171d;color:#ddd;padding:9px 15px;border-radius:6px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{border-color:#ff3156;background:#30111c;color:#fff}
+main{max-width:980px;margin:auto;padding:40px 24px 60px}
+.hero{padding:32px;border:1px solid #38242c;background:radial-gradient(ellipse at 90% 0%,#36101e,transparent 65%),#121116;border-radius:16px;margin-bottom:22px}
+.eyebrow{color:#ff5572;font-size:12px;font-weight:700;letter-spacing:.22em}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.14;margin:12px 0}
+h2{font-size:19px;color:#fafafa;margin:0 0 10px}
+h3{font-size:16px;color:#fff;margin:0 0 8px}
+p{margin:0 0 12px;color:#c3c2cc}
+section{background:#131217;border:1px solid #2d2932;border-radius:12px;padding:24px;margin-bottom:14px}
+.notice{border-left:3px solid #ff3156;background:#21151c;padding:15px;margin:18px 0;color:#f1c9d2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:#0f0e13;border:1px solid #26232b;border-radius:10px;padding:18px}
+code{background:#1a1820;border:1px solid #2d2a33;border-radius:5px;padding:2px 7px;color:#ff9fb1;font-size:0.86em;word-break:break-all}
+pre{background:#0b0a0e;border:1px solid #26232b;border-radius:9px;padding:16px;overflow:auto;color:#d7d4de;font-size:0.85em;line-height:1.6}
+ol{padding-left:22px;margin:0;color:#c3c2cc}
+li{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid #26232b;font-size:0.92em}
+th{color:#8f8b99;font-size:0.78em;letter-spacing:.08em;text-transform:uppercase}
+a{color:#ff718a}
+a:focus-visible,button:focus-visible{outline:2px solid #ff718a;outline-offset:3px}
+footer{border-top:1px solid #302c34;padding:25px;text-align:center;color:#a09ca9;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:22px 15px}.hero{padding:23px}section{padding:19px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand">KURAI <b>APPS</b> / DISCORD KULLANIM</div>
+  <div class="langs" aria-label="Language">
+    <button data-lang="tr" aria-pressed="true">TR</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+    <button data-lang="ru" aria-pressed="false">RU</button>
+  </div>
+</div></header>
+
+<main>
+  <!-- TR -->
+  <div data-language="tr" lang="tr">
+    <div class="hero">
+      <div class="eyebrow">KURAI / DISCORD BOT KULLANIM</div>
+      <h1>Discord Bot Kullanım Kılavuzu</h1>
+      <p>KURAI APPS Discord botunu kurma, yapılandırma ve kullanma adımları.</p>
+    </div>
+
+    <section>
+      <h2>Bot Hakkında</h2>
+      <p>KURAI APPS Discord botu, sunucunuzda OTP doğrulama, davet yönetimi ve topluluk işlemleri sunar. Bot komutları sunucu içinde çalışır ve yalnızca gerekli verileri geçici olarak işler.</p>
+    </section>
+
+    <section>
+      <h2>Kurulum</h2>
+      <ol>
+        <li>Discord Developer Portal'da uygulama oluşturun.</li>
+        <li>Bot sekmesinden token alın.</li>
+        <li>OAuth2 → URL Generator'dan <code>bot</code> ve <code>applications.commands</code> kapsamlarını seçin.</li>
+        <li>Üretilen URL ile botu sunucunuza ekleyin.</li>
+        <li>Botu yönetici izniyle sunucuya davet edin.</li>
+        <li>Token ve Guild ID'yi ortam değişkenlerine yazın.</li>
+      </ol>
+      <h3>Ortam Değişkenleri</h3>
+      <pre>DISCORD_BOT_TOKEN=MTIzNDU2...
+DISCORD_GUILD_ID=123456789012345678
+DISCORD_ADMIN_CHANNEL_ID=123456789012345679
+DISCORD_BOT_PREFIX=!kurai</pre>
+    </section>
+
+    <section>
+      <h2>Komutlar</h2>
+      <table>
+        <thead><tr><th>Komut</th><th>Açıklama</th></tr></thead>
+        <tbody>
+          <tr><td><code>/start</code></td><td>Hoşgeldin mesajı ve UID gösterimi.</td></tr>
+          <tr><td><code>/verify</code></td><td>Grup/sunucu üyeliğini doğrular.</td></tr>
+          <tr><td><code>/getid</code></td><td>Kullanıcının UID'sini gösterir.</td></tr>
+          <tr><td><code>/help</code></td><td>Komut listesini gösterir.</td></tr>
+        </tbody>
+      </table>
+      <h3>Yetkili Komutlar</h3>
+      <table>
+        <thead><tr><th>Komut</th><th>Açıklama</th></tr></thead>
+        <tbody>
+          <tr><td><code>!kurai rotate</code></td><td>Docs rotasyonunu başlatır.</td></tr>
+          <tr><td><code>!kurai broadcast</code></td><td>Toplu duyuru gönderir.</td></tr>
+          <tr><td><code>!kurai ban</code></td><td>Kullanıcıyı yasaklar.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Roller ve Yetkiler</h2>
+      <p>Bot, bağış ve aktiviteye göre otomatik rol atar. Roller <code>DISCORD_ADMIN_ROLE_IDS</code> ile yönetilir. Yönetici kanalı <code>DISCORD_ADMIN_CHANNEL_ID</code> üzerinden belirlenir.</p>
+      <div class="grid">
+        <div class="card"><h3>Admin</h3><p>Tüm komutlar ve panel erişimi.</p></div>
+        <div class="card"><h3>Moderatör</h3><p>Duyuru ve yasaklama yetkisi.</p></div>
+        <div class="card"><h3>Üye</h3><p>Doğrulama ve temel komutlar.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Sorun Giderme</h2>
+      <table>
+        <thead><tr><th>Sorun</th><th>Çözüm</th></tr></thead>
+        <tbody>
+          <tr><td>Bot çevrimdışı</td><td>Token'ı kontrol edin, botu yeniden başlatın.</td></tr>
+          <tr><td>Komutlar görünmüyor</td><td>Guild ID'yi ve <code>applications.commands</code> kapsamını kontrol edin.</td></tr>
+          <tr><td>Yetki hatası</td><td>Botun sunucuda yönetici izni olduğundan emin olun.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Veri Silme</h2>
+      <p>Bot verilerinizin silinmesini talep etmek için <a href="delete-account.html">Hesabı Sil</a> sayfasını kullanın.</p>
+      <p>Ayrıntılı bilgi: <a href="discord-bot.html">Discord Bot Hizmet Koşulları ve Gizlilik</a></p>
+    </section>
+
+    <div class="notice">
+      Destek: <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>
+    </div>
+  </div>
+
+  <!-- EN -->
+  <div data-language="en" lang="en" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / DISCORD BOT GUIDE</div>
+      <h1>Discord Bot Usage Guide</h1>
+      <p>Steps to install, configure and use the KURAI APPS Discord bot.</p>
+    </div>
+
+    <section>
+      <h2>About</h2>
+      <p>The KURAI APPS Discord bot provides OTP verification, invite management and community operations in your server. Commands run inside the server and only necessary data is processed temporarily.</p>
+    </section>
+
+    <section>
+      <h2>Setup</h2>
+      <ol>
+        <li>Create an application in the Discord Developer Portal.</li>
+        <li>Copy the token from the Bot tab.</li>
+        <li>In OAuth2 → URL Generator select <code>bot</code> and <code>applications.commands</code>.</li>
+        <li>Add the bot to your server using the generated URL.</li>
+        <li>Invite the bot with administrator permission.</li>
+        <li>Write the token and Guild ID to environment variables.</li>
+      </ol>
+      <h3>Environment Variables</h3>
+      <pre>DISCORD_BOT_TOKEN=MTIzNDU2...
+DISCORD_GUILD_ID=123456789012345678
+DISCORD_ADMIN_CHANNEL_ID=123456789012345679
+DISCORD_BOT_PREFIX=!kurai</pre>
+    </section>
+
+    <section>
+      <h2>Commands</h2>
+      <table>
+        <thead><tr><th>Command</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td><code>/start</code></td><td>Welcome message and UID.</td></tr>
+          <tr><td><code>/verify</code></td><td>Verifies server membership.</td></tr>
+          <tr><td><code>/getid</code></td><td>Shows the user's UID.</td></tr>
+          <tr><td><code>/help</code></td><td>Command list.</td></tr>
+        </tbody>
+      </table>
+      <h3>Admin Commands</h3>
+      <table>
+        <thead><tr><th>Command</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td><code>!kurai rotate</code></td><td>Starts Docs rotation.</td></tr>
+          <tr><td><code>!kurai broadcast</code></td><td>Sends a broadcast.</td></tr>
+          <tr><td><code>!kurai ban</code></td><td>Bans a user.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Roles</h2>
+      <p>The bot assigns roles automatically based on donations and activity. Roles are managed via <code>DISCORD_ADMIN_ROLE_IDS</code>. The admin channel is set by <code>DISCORD_ADMIN_CHANNEL_ID</code>.</p>
+      <div class="grid">
+        <div class="card"><h3>Admin</h3><p>All commands and panel access.</p></div>
+        <div class="card"><h3>Moderator</h3><p>Announcement and ban rights.</p></div>
+        <div class="card"><h3>Member</h3><p>Verification and basic commands.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Troubleshooting</h2>
+      <table>
+        <thead><tr><th>Issue</th><th>Fix</th></tr></thead>
+        <tbody>
+          <tr><td>Bot offline</td><td>Check the token and restart the bot.</td></tr>
+          <tr><td>Commands missing</td><td>Check Guild ID and <code>applications.commands</code> scope.</td></tr>
+          <tr><td>Permission error</td><td>Ensure the bot has administrator permission.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Data Deletion</h2>
+      <p>To request deletion of bot data use the <a href="delete-account.html?lang=en">Delete Account</a> page.</p>
+      <p>Details: <a href="discord-bot.html?lang=en">Discord Bot Terms and Privacy</a></p>
+    </section>
+
+    <div class="notice">
+      Support: <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>
+    </div>
+  </div>
+
+  <!-- RU -->
+  <div data-language="ru" lang="ru" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / DISCORD BOT</div>
+      <h1>Руководство по Discord-боту</h1>
+      <p>Установка, настройка и использование Discord-бота KURAI APPS.</p>
+    </div>
+
+    <section>
+      <h2>О боте</h2>
+      <p>Discord-бот KURAI APPS обеспечивает OTP-верификацию, управление приглашениями и операции сообщества. Команды выполняются на сервере, данные обрабатываются временно.</p>
+    </section>
+
+    <section>
+      <h2>Установка</h2>
+      <ol>
+        <li>Создайте приложение в Discord Developer Portal.</li>
+        <li>Скопируйте токен со вкладки Bot.</li>
+        <li>В OAuth2 → URL Generator выберите <code>bot</code> и <code>applications.commands</code>.</li>
+        <li>Добавьте бота на сервер по сгенерированной ссылке.</li>
+        <li>Выдайте боту права администратора.</li>
+        <li>Запишите токен и Guild ID в переменные окружения.</li>
+      </ol>
+      <h3>Переменные окружения</h3>
+      <pre>DISCORD_BOT_TOKEN=MTIzNDU2...
+DISCORD_GUILD_ID=123456789012345678
+DISCORD_ADMIN_CHANNEL_ID=123456789012345679
+DISCORD_BOT_PREFIX=!kurai</pre>
+    </section>
+
+    <section>
+      <h2>Команды</h2>
+      <table>
+        <thead><tr><th>Команда</th><th>Описание</th></tr></thead>
+        <tbody>
+          <tr><td><code>/start</code></td><td>Приветствие и UID.</td></tr>
+          <tr><td><code>/verify</code></td><td>Проверка членства на сервере.</td></tr>
+          <tr><td><code>/getid</code></td><td>Показывает UID пользователя.</td></tr>
+          <tr><td><code>/help</code></td><td>Список команд.</td></tr>
+        </tbody>
+      </table>
+      <h3>Команды администратора</h3>
+      <table>
+        <thead><tr><th>Команда</th><th>Описание</th></tr></thead>
+        <tbody>
+          <tr><td><code>!kurai rotate</code></td><td>Запускает ротацию Docs.</td></tr>
+          <tr><td><code>!kurai broadcast</code></td><td>Отправляет объявление.</td></tr>
+          <tr><td><code>!kurai ban</code></td><td>Блокирует пользователя.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Роли</h2>
+      <p>Бот автоматически назначает роли на основе донатов и активности. Роли управляются через <code>DISCORD_ADMIN_ROLE_IDS</code>. Админ-канал задаётся <code>DISCORD_ADMIN_CHANNEL_ID</code>.</p>
+      <div class="grid">
+        <div class="card"><h3>Admin</h3><p>Все команды и доступ к панели.</p></div>
+        <div class="card"><h3>Модератор</h3><p>Объявления и блокировки.</p></div>
+        <div class="card"><h3>Участник</h3><p>Верификация и базовые команды.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Устранение проблем</h2>
+      <table>
+        <thead><tr><th>Проблема</th><th>Решение</th></tr></thead>
+        <tbody>
+          <tr><td>Бот офлайн</td><td>Проверьте токен и перезапустите бота.</td></tr>
+          <tr><td>Команды не видны</td><td>Проверьте Guild ID и <code>applications.commands</code>.</td></tr>
+          <tr><td>Ошибка прав</td><td>Убедитесь, что у бота права администратора.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Удаление данных</h2>
+      <p>Для запроса удаления данных бота используйте страницу <a href="delete-account.html?lang=ru">Удалить аккаунт</a>.</p>
+      <p>Подробнее: <a href="discord-bot.html?lang=ru">Условия и конфиденциальность</a></p>
+    </section>
+
+    <div class="notice">
+      Поддержка: <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>
+    </div>
+  </div>
+</main>
+
+<footer>© 2026 KURAI APPS · <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a></footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-lang]');
+  var blocks = document.querySelectorAll('[data-language]');
+  function set(lang){
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+    blocks.forEach(function(bl){ bl.hidden = bl.getAttribute('data-language') !== lang; });
+    document.documentElement.lang = lang;
+  }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-lang')); }); });
+  var q = new URLSearchParams(location.search).get('lang');
+  set(q === 'en' || q === 'ru' ? q : 'tr');
+})();
+</script>
+</body>
+</html>

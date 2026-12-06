@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KURAI APPS | Telegram Bot</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#09090c;color:#e6e6eb;font:16px/1.75 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#101014f5;border-bottom:1px solid #353039;backdrop-filter:blur(12px)}
+.bar{max-width:980px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.18em;color:#fff}
+.brand b{color:#ff3156}
+.langs{display:flex;gap:6px}
+button{border:1px solid #44404a;background:#18171d;color:#ddd;padding:9px 15px;border-radius:6px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{border-color:#ff3156;background:#30111c;color:#fff}
+main{max-width:980px;margin:auto;padding:40px 24px 60px}
+.hero{padding:32px;border:1px solid #38242c;background:radial-gradient(ellipse at 90% 0%,#36101e,transparent 65%),#121116;border-radius:16px;margin-bottom:22px}
+.eyebrow{color:#ff5572;font-size:12px;font-weight:700;letter-spacing:.22em}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.14;margin:12px 0}
+h2{font-size:19px;color:#fafafa;margin:0 0 10px}
+h3{font-size:16px;color:#fff;margin:0 0 8px}
+p{margin:0 0 12px;color:#c3c2cc}
+section{background:#131217;border:1px solid #2d2932;border-radius:12px;padding:24px;margin-bottom:14px}
+.notice{border-left:3px solid #ff3156;background:#21151c;padding:15px;margin:18px 0;color:#f1c9d2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:#0f0e13;border:1px solid #26232b;border-radius:10px;padding:18px}
+code{background:#1a1820;border:1px solid #2d2a33;border-radius:5px;padding:2px 7px;color:#ff9fb1;font-size:0.86em;word-break:break-all}
+pre{background:#0b0a0e;border:1px solid #26232b;border-radius:9px;padding:16px;overflow:auto;color:#d7d4de;font-size:0.85em;line-height:1.6}
+ol{padding-left:22px;margin:0;color:#c3c2cc}
+li{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid #26232b;font-size:0.92em}
+th{color:#8f8b99;font-size:0.78em;letter-spacing:.08em;text-transform:uppercase}
+a{color:#ff718a}
+a:focus-visible,button:focus-visible{outline:2px solid #ff718a;outline-offset:3px}
+footer{border-top:1px solid #302c34;padding:25px;text-align:center;color:#a09ca9;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:22px 15px}.hero{padding:23px}section{padding:19px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand">KURAI <b>APPS</b> / TELEGRAM BOT</div>
+  <div class="langs" aria-label="Language">
+    <button data-lang="tr" aria-pressed="true">TR</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+    <button data-lang="ru" aria-pressed="false">RU</button>
+  </div>
+</div></header>
+
+<main>
+  <!-- TR -->
+  <div data-language="tr" lang="tr">
+    <div class="hero">
+      <div class="eyebrow">KURAI / TELEGRAM BOT</div>
+      <h1>KURAI APPS Telegram Botu</h1>
+      <p>Resmî Telegram botu — hesap doğrulama, uygulamalar, abonelikler, güncellemeler ve destek.</p>
+    </div>
+
+    <section>
+      <h2>Bot Hakkında</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Bot Adı</h3>
+          <p>KURAI APPS</p>
+        </div>
+        <div class="card">
+          <h3>Kullanıcı Adı</h3>
+          <code>@kurai_apps_Bot</code>
+        </div>
+        <div class="card">
+          <h3>Bot ID</h3>
+          <code>9096241623</code>
+        </div>
+        <div class="card">
+          <h3>Durum</h3>
+          <p>Aktif ✅</p>
+        </div>
+      </div>
+      <p style={{ marginTop: 14 }}>
+        KURAI APPS ekosistemine resmî erişim noktası. Güvenli hesap doğrulama, ücretsiz ve premium uygulamalar, abonelik yönetimi, KURAI Manager indirme, uygulama güncellemeleri, hesap güvenliği bildirimleri ve teknik destek sunar.
+      </p>
+    </section>
+
+    <section>
+      <h2>Komutlar</h2>
+      <table>
+        <thead><tr><th>Komut</th><th>Açıklama</th></tr></thead>
+        <tbody>
+          <tr><td><code>/start</code></td><td>KURAI APPS ana menüsü</td></tr>
+          <tr><td><code>/login</code></td><td>Hesabına giriş yap</td></tr>
+          <tr><td><code>/register</code></td><td>Yeni hesap oluştur</td></tr>
+          <tr><td><code>/verify</code></td><td>Hesabını doğrula</td></tr>
+          <tr><td><code>/account</code></td><td>Hesap bilgilerini görüntüle</td></tr>
+          <tr><td><code>/apps</code></td><td>Tüm uygulamaları görüntüle</td></tr>
+          <tr><td><code>/free</code></td><td>Ücretsiz uygulamalar</td></tr>
+          <tr><td><code>/premium</code></td><td>Premium uygulamalar</td></tr>
+          <tr><td><code>/subscription</code></td><td>Abonelik durumun</td></tr>
+          <tr><td><code>/license</code></td><td>Lisans bilgilerin</td></tr>
+          <tr><td><code>/manager</code></td><td>KURAI Manager indir</td></tr>
+          <tr><td><code>/updates</code></td><td>Yeni güncellemeler</td></tr>
+          <tr><td><code>/devices</code></td><td>Bağlı cihazların</td></tr>
+          <tr><td><code>/notifications</code></td><td>Bildirim tercihleri</td></tr>
+          <tr><td><code>/website</code></td><td>KURAI APPS web sitesi</td></tr>
+          <tr><td><code>/settings</code></td><td>Hesap ayarları</td></tr>
+          <tr><td><code>/support</code></td><td>Teknik destek</td></tr>
+          <tr><td><code>/privacy</code></td><td>Gizlilik politikası</td></tr>
+          <tr><td><code>/logout</code></td><td>Bot ile hesap bağlantısını kes</td></tr>
+          <tr><td><code>/help</code></td><td>Yardım menüsü</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Bot Ayarları</h2>
+      <table>
+        <thead><tr><th>Ayar</th><th>Değer</th></tr></thead>
+        <tbody>
+          <tr><td>Inline Mode</td><td>OFF</td></tr>
+          <tr><td>Secretary Mode</td><td>OFF</td></tr>
+          <tr><td>Allow Groups</td><td>OFF</td></tr>
+          <tr><td>Group Privacy</td><td>ON</td></tr>
+          <tr><td>Group Admin Rights</td><td>Yetki verilmedi</td></tr>
+          <tr><td>Channel Admin Rights</td><td>Yetki verilmedi</td></tr>
+          <tr><td>Payments</td><td>Kullanılmıyor</td></tr>
+          <tr><td>Menu Button</td><td>Varsayılan komut menüsü</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Gizlilik</h2>
+      <p>Bot, doğrulama amacıyla aşağıdaki verileri geçici olarak işler:</p>
+      <div class="grid">
+        <div class="card"><h3>Telegram kullanıcı ID</h3><p>Kullanıcıyı tanımlamak için.</p></div>
+        <div class="card"><h3>Kullanıcı adı</h3><p>Hesap eşleştirmesi için.</p></div>
+        <div class="card"><h3>Mesaj içeriği</h3><p>Komut işleme süresince; kalıcı saklanmaz.</p></div>
+      </div>
+      <p>Veriler üçüncü taraflarla paylaşılmaz, satılmaz veya kiralanmaz.</p>
+      <p>Doğrudan bağlantı: <a href="delete-account.html">Hesabı Sil</a></p>
+    </section>
+
+    <section>
+      <h2>Web Sitesi</h2>
+      <p><a href="https://kurai-meta.vercel.app">https://kurai-meta.vercel.app</a></p>
+      <p>Gizlilik Politikası: <a href="https://kurai-meta.vercel.app/privacy">https://kurai-meta.vercel.app/privacy</a></p>
+    </section>
+
+    <div class="notice">
+      Destek: <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>
+    </div>
+  </div>
+
+  <!-- EN -->
+  <div data-language="en" lang="en" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / TELEGRAM BOT</div>
+      <h1>KURAI APPS Telegram Bot</h1>
+      <p>Official Telegram bot — account verification, applications, subscriptions, updates and support.</p>
+    </div>
+
+    <section>
+      <h2>About</h2>
+      <div class="grid">
+        <div class="card"><h3>Name</h3><p>KURAI APPS</p></div>
+        <div class="card"><h3>Username</h3><code>@kurai_apps_Bot</code></div>
+        <div class="card"><h3>Bot ID</h3><code>9096241623</code></div>
+        <div class="card"><h3>Status</h3><p>Active ✅</p></div>
+      </div>
+      <p style={{ marginTop: 14 }}>Official gateway to the KURAI ecosystem. Secure account verification, free and premium applications, subscription management, KURAI Manager downloads, application updates, account security notifications and technical support.</p>
+    </section>
+
+    <section>
+      <h2>Commands</h2>
+      <table>
+        <thead><tr><th>Command</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td><code>/start</code></td><td>KURAI APPS main menu</td></tr>
+          <tr><td><code>/login</code></td><td>Sign in to your account</td></tr>
+          <tr><td><code>/register</code></td><td>Create a new account</td></tr>
+          <tr><td><code>/verify</code></td><td>Verify your account</td></tr>
+          <tr><td><code>/account</code></td><td>View account info</td></tr>
+          <tr><td><code>/apps</code></td><td>List all applications</td></tr>
+          <tr><td><code>/free</code></td><td>Free applications</td></tr>
+          <tr><td><code>/premium</code></td><td>Premium applications</td></tr>
+          <tr><td><code>/subscription</code></td><td>Subscription status</td></tr>
+          <tr><td><code>/license</code></td><td>License info</td></tr>
+          <tr><td><code>/manager</code></td><td>Download KURAI Manager</td></tr>
+          <tr><td><code>/updates</code></td><td>New updates</td></tr>
+          <tr><td><code>/devices</code></td><td>Connected devices</td></tr>
+          <tr><td><code>/notifications</code></td><td>Notification preferences</td></tr>
+          <tr><td><code>/website</code></td><td>KURAI APPS website</td></tr>
+          <tr><td><code>/settings</code></td><td>Account settings</td></tr>
+          <tr><td><code>/support</code></td><td>Technical support</td></tr>
+          <tr><td><code>/privacy</code></td><td>Privacy policy</td></tr>
+          <tr><td><code>/logout</code></td><td>Disconnect bot from account</td></tr>
+          <tr><td><code>/help</code></td><td>Help menu</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>The bot temporarily processes Telegram user ID, username and message content during command processing. Data is not shared with, sold or rented to third parties.</p>
+      <p>Direct link: <a href="delete-account.html?lang=en">Delete Account</a></p>
+    </section>
+
+    <div class="notice">
+      Support: <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>
+    </div>
+  </div>
+
+  <!-- RU -->
+  <div data-language="ru" lang="ru" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / TELEGRAM BOT</div>
+      <h1>Telegram-бот KURAI APPS</h1>
+      <p>Официальный бот — верификация аккаунта, приложения, подписки, обновления и поддержка.</p>
+    </div>
+
+    <section>
+      <h2>О боте</h2>
+      <div class="grid">
+        <div class="card"><h3>Имя</h3><p>KURAI APPS</p></div>
+        <div class="card"><h3>Username</h3><code>@kurai_apps_Bot</code></div>
+        <div class="card"><h3>Bot ID</h3><code>9096241623</code></div>
+        <div class="card"><h3>Статус</h3><p>Активен ✅</p></div>
+      </div>
+      <p style={{ marginTop: 14 }}>Официальная точка входа в экосистему KURAI. Безопасная верификация, бесплатные и премиум-приложения, управление подписками, загрузка KURAI Manager, обновления, уведомления безопасности и техподдержка.</p>
+    </section>
+
+    <section>
+      <h2>Команды</h2>
+      <table>
+        <thead><tr><th>Команда</th><th>Описание</th></tr></thead>
+        <tbody>
+          <tr><td><code>/start</code></td><td>Главное меню KURAI APPS</td></tr>
+          <tr><td><code>/login</code></td><td>Войти в аккаунт</td></tr>
+          <tr><td><code>/register</code></td><td>Создать аккаунт</td></tr>
+          <tr><td><code>/verify</code></td><td>Верифицировать аккаунт</td></tr>
+          <tr><td><code>/account</code></td><td>Информация об аккаунте</td></tr>
+          <tr><td><code>/apps</code></td><td>Все приложения</td></tr>
+          <tr><td><code>/free</code></td><td>Бесплатные приложения</td></tr>
+          <tr><td><code>/premium</code></td><td>Премиум-приложения</td></tr>
+          <tr><td><code>/subscription</code></td><td>Статус подписки</td></tr>
+          <tr><td><code>/license</code></td><td>Информация о лицензии</td></tr>
+          <tr><td><code>/manager</code></td><td>Скачать KURAI Manager</td></tr>
+          <tr><td><code>/updates</code></td><td>Новые обновления</td></tr>
+          <tr><td><code>/devices</code></td><td>Подключённые устройства</td></tr>
+          <tr><td><code>/notifications</code></td><td>Настройки уведомлений</td></tr>
+          <tr><td><code>/website</code></td><td>Веб-сайт KURAI APPS</td></tr>
+          <tr><td><code>/settings</code></td><td>Настройки аккаунта</td></tr>
+          <tr><td><code>/support</code></td><td>Техподдержка</td></tr>
+          <tr><td><code>/privacy</code></td><td>Политика конфиденциальности</td></tr>
+          <tr><td><code>/logout</code></td><td>Отключить бота от аккаунта</td></tr>
+          <tr><td><code>/help</code></td><td>Меню помощи</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Конфиденциальность</h2>
+      <p>Бот временно обрабатывает Telegram user ID, username и содержимое сообщений во время обработки команд. Данные не передаются, не продаются и не сдаются в аренду третьим лицам.</p>
+      <p>Прямая ссылка: <a href="delete-account.html?lang=ru">Удалить аккаунт</a></p>
+    </div>
+
+    <div class="notice">
+      Поддержка: <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a>
+    </div>
+  </div>
+</main>
+
+<footer>© 2026 KURAI APPS · <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a></footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-lang]');
+  var blocks = document.querySelectorAll('[data-language]');
+  function set(lang){
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+    blocks.forEach(function(bl){ bl.hidden = bl.getAttribute('data-language') !== lang; });
+    document.documentElement.lang = lang;
+  }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ set(b.getAttribute('data-lang')); }); });
+  var q = new URLSearchParams(location.search).get('lang');
+  set(q === 'en' || q === 'ru' ? q : 'tr');
+})();
+</script>
+</body>
+</html>
