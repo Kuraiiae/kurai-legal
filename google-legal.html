@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KURAI APPS | Google — Gizlilik ve Kullanım Koşulları</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#09090c;color:#e6e6eb;font:16px/1.75 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#101014f5;border-bottom:1px solid #353039;backdrop-filter:blur(12px)}
+.bar{max-width:1150px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.18em;color:#fff}
+.brand b{color:#ff3156}
+.langs{display:flex;gap:6px}
+button{border:1px solid #44404a;background:#18171d;color:#ddd;padding:9px 15px;border-radius:6px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{border-color:#ff3156;background:#30111c;color:#fff}
+main{max-width:1150px;margin:auto;padding:45px 24px 60px}
+.hero{padding:35px;border:1px solid #38242c;background:radial-gradient(ellipse at 90% 0%,#36101e,transparent 65%),#121116;border-radius:16px;margin-bottom:24px}
+.eyebrow{color:#ff5572;font-size:12px;font-weight:700;letter-spacing:.22em}
+h1{font-size:clamp(30px,5vw,54px);line-height:1.12;margin:14px 0}
+p{margin:0;color:#c3c2cc}
+h2.sec{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#8f8b99;margin:38px 0 14px}
+.card{padding:26px;border:1px solid #2d2932;border-radius:12px;background:#131217;margin-bottom:16px}
+.card h3{font-size:20px;color:#fafafa;margin:0 0 10px}
+.card p{font-size:15px;color:#b5b2bf;margin:0 0 10px}
+.card ul{margin:8px 0 0;padding-left:22px;color:#b5b2bf;font-size:15px}
+.card li{margin-bottom:6px}
+.notice{border-left:3px solid #ff3156;background:#21151c;padding:15px;margin:22px 0;color:#f1c9d2}
+footer{border-top:1px solid #302c34;padding:25px;text-align:center;color:#a09ca9;font-size:13px}
+a{color:#ff718a}
+a:focus-visible,button:focus-visible{outline:2px solid #ff718a;outline-offset:3px}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:22px 15px}.hero{padding:23px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="brand">KURAI <b>APPS</b> / Google</div>
+  <div class="langs" aria-label="Language">
+    <button data-lang="tr" aria-pressed="true">TR</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+    <button data-lang="ru" aria-pressed="false">RU</button>
+  </div>
+</div></header>
+<main>
+  <div data-language="tr" lang="tr">
+    <div class="hero">
+      <div class="eyebrow">KURAI / GOOGLE İLE GİRİŞ</div>
+      <h1>Google — Gizlilik ve Kullanım Koşulları</h1>
+      <p>Bu belge KURAI APPS'in Google ile oturum açma (Google Sign-In) entegrasyonunun amacını, işlediği verileri ve kullanıcı haklarını açıklar.</p>
+    </div>
+
+    <h2 class="sec" id="privacy">Gizlilik Politikası</h2>
+    <div class="card">
+      <h3>Uygulamanın Amacı</h3>
+      <p>KURAI APPS, kullanıcının Google hesabıyla güvenli biçimde oturum açmasını ve tek bir KURAI hesabı altında KURAI web sitesi, KURAI APPS MANAGER ve KURAI CORE API hizmetlerine erişmesini sağlar.</p>
+      <ul>
+        <li>Giriş, Google OAuth 2.0 yetkilendirme kodu akışı ve PKCE ile yapılır.</li>
+        <li>Kullanıcı, Google hesap seçicisinde hangi hesabı kullanacağını kendisi seçer.</li>
+        <li>Google hesabı yalnızca oturum kimliği doğrulaması için kullanılır; KURAI Google hesabı adına işlem yapmaz.</li>
+        <li>Gmail, Drive, Takvim, Kişiler veya Google Workspace verilerine erişim talep edilmez.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Talep Edilen Yetkiler (Scopes)</h3>
+      <ul>
+        <li><b>openid</b> — kimliğin doğrulanması ve kararlı kullanıcı kimliği (sub).</li>
+        <li><b>userinfo.email</b> — hesap e-posta adresi ve doğrulama durumu.</li>
+        <li><b>userinfo.profile</b> — görünen ad ve temel profil bilgisi.</li>
+      </ul>
+      <p>Bunların dışında hiçbir Google API yetkisi istenmez.</p>
+    </div>
+    <div class="card">
+      <h3>İşlenen Veriler</h3>
+      <ul>
+        <li><b>Kimlik verisi:</b> Google kullanıcı kimliği (sub), e-posta adresi, e-posta doğrulama durumu, görünen ad.</li>
+        <li><b>Oturum verisi:</b> KURAI oturum çerezi, oturum oluşturma ve son görülme zamanı, cihaz adı ve platform (yalnızca MANAGER eşleştirmesinde).</li>
+        <li><b>Teknik veriler:</b> IP adresi, tarayıcı/istemci bilgisi, hata ve güvenlik kayıtları.</li>
+        <li><b>Erişim belirteci (access token):</b> yalnızca profil bilgisini bir kez okumak için kullanılır ve saklanmaz. Yenileme belirteci (refresh token) talep edilmez ve saklanmaz.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Veri Saklama ve Güvenlik</h3>
+      <p>Kimlik kaydı, hesap var olduğu sürece saklanır. Hesap silindiğinde veya Google bağlantısı kaldırıldığında ilgili kimlik kaydı 30 gün içinde kalıcı olarak silinir. Tüm OAuth trafiği HTTPS üzerinden yürür, oturum çerezleri HttpOnly ve Secure olarak işaretlenir, erişim belirteçleri kalıcı depoya yazılmaz.</p>
+    </div>
+    <div class="card">
+      <h3>Google API Hizmetleri Kullanıcı Verisi Politikası</h3>
+      <p>KURAI APPS'in Google API'lerinden aldığı bilgilerin kullanımı, sınırlı kullanım (Limited Use) şartları dahil olmak üzere <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">Google API Hizmetleri Kullanıcı Verisi Politikası</a> ile uyumludur. Google kullanıcı verileri reklam amacıyla kullanılmaz, satılmaz ve üçüncü taraflarla paylaşılmaz.</p>
+    </div>
+    <div class="card">
+      <h3>Paylaşım</h3>
+      <p>Google giriş verileri üçüncü taraflarla paylaşılmaz. Yalnızca hizmetin çalışması için gereken altyapı sağlayıcıları (barındırma, veritabanı, e-posta gönderimi) veri işleyen sıfatıyla kullanılır.</p>
+    </div>
+
+    <h2 class="sec" id="terms">Kullanım Koşulları</h2>
+    <div class="card">
+      <h3>Kullanıcı Hakları ve Yükümlülükleri</h3>
+      <ul>
+        <li>Yalnızca sizin kontrol ettiğiniz Google hesaplarıyla giriş yapma yükümlülüğü.</li>
+        <li>Google bağlantısını istediğiniz zaman <a href="https://myaccount.google.com/permissions" target="_blank" rel="noreferrer">Google Hesabı → Üçüncü taraf uygulamalar</a> ekranından kaldırma hakkı.</li>
+        <li>Hesabınızdaki verilerin kopyasını isteme, düzeltilmesini ve silinmesini talep etme hakkı.</li>
+        <li>Hesabı KURAI APPS üzerinden kalıcı olarak silme hakkı (30 gün geri alma süresi).</li>
+        <li>Google hesabının güvenliğinden ve erişim bilgilerinin gizliliğinden kullanıcı sorumludur.</li>
+        <li>Hizmetin yürürlükteki Google API koşullarına ve KURAI kullanım koşullarına uygun kullanılması.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Hizmetin Sunumu</h3>
+      <p>Google ile giriş, Google tarafındaki kesintilerden bağımsız olarak sunulur; Google hizmetinde yaşanan kesintilerden KURAI APPS sorumlu tutulamaz. Giriş yöntemi ilgili Google uygulamasının onay durumuna göre geçici olarak devre dışı kalabilir.</p>
+    </div>
+    <div class="notice">Google, Google LLC'nin tescilli markasıdır. KURAI APPS, Google LLC ile bağlantılı veya onun tarafından desteklenen bir hizmet değildir.</div>
+  </div>
+
+  <div data-language="en" lang="en" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / SIGN IN WITH GOOGLE</div>
+      <h1>Google — Privacy Policy and Terms of Service</h1>
+      <p>This document explains the purpose of KURAI APPS' Google Sign-In integration, the data it processes and the rights of the user.</p>
+    </div>
+
+    <h2 class="sec">Privacy Policy</h2>
+    <div class="card">
+      <h3>Purpose of the Integration</h3>
+      <p>KURAI APPS lets a user sign in securely with a Google Account and use the KURAI website, KURAI APPS MANAGER and the KURAI CORE API under a single KURAI account.</p>
+      <ul>
+        <li>Sign-in uses the Google OAuth 2.0 authorization code flow with PKCE.</li>
+        <li>The user picks the account in the Google account chooser.</li>
+        <li>The Google account is used only to verify the session identity; KURAI never acts on the Google account.</li>
+        <li>No access to Gmail, Drive, Calendar, Contacts or Google Workspace data is requested.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Requested Scopes</h3>
+      <ul>
+        <li><b>openid</b> — identity verification and the stable user identifier (sub).</li>
+        <li><b>userinfo.email</b> — account e-mail address and verification state.</li>
+        <li><b>userinfo.profile</b> — display name and basic profile information.</li>
+      </ul>
+      <p>No other Google API permission is requested.</p>
+    </div>
+    <div class="card">
+      <h3>Information Processed</h3>
+      <ul>
+        <li><b>Identity data:</b> Google user identifier (sub), e-mail address, e-mail verification state, display name.</li>
+        <li><b>Session data:</b> KURAI session cookie, session creation and last-seen time, device name and platform (MANAGER pairing only).</li>
+        <li><b>Technical data:</b> IP address, browser/client information, error and security logs.</li>
+        <li><b>Access token:</b> used once to read the profile and never stored. No refresh token is requested or stored.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Retention and Security</h3>
+      <p>The identity record is kept while the account exists. When the account is deleted or the Google link is removed, the identity record is permanently deleted within 30 days. All OAuth traffic uses HTTPS, session cookies are HttpOnly and Secure, and access tokens are never written to persistent storage.</p>
+    </div>
+    <div class="card">
+      <h3>Google API Services User Data Policy</h3>
+      <p>KURAI APPS' use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is not used for advertising, is not sold and is not shared with third parties.</p>
+    </div>
+    <div class="card">
+      <h3>Sharing</h3>
+      <p>Google sign-in data is not shared with third parties. Only the infrastructure providers required to run the service (hosting, database, transactional e-mail) are used as data processors.</p>
+    </div>
+
+    <h2 class="sec">Terms of Service</h2>
+    <div class="card">
+      <h3>User Rights and Obligations</h3>
+      <ul>
+        <li>Sign in only with Google accounts you control.</li>
+        <li>Remove the Google link at any time from <a href="https://myaccount.google.com/permissions" target="_blank" rel="noreferrer">Google Account → Third-party apps</a>.</li>
+        <li>Request a copy of your data, and request correction or deletion.</li>
+        <li>Permanently delete the account from KURAI APPS (30-day grace period).</li>
+        <li>The user is responsible for the security of the Google account and its credentials.</li>
+        <li>Use the service in line with the applicable Google API terms and the KURAI terms of service.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Service Availability</h3>
+      <p>Google Sign-In is provided independently of outages on Google's side; KURAI APPS is not liable for interruptions in Google's service. The sign-in method may be temporarily unavailable depending on the review status of the related Google application.</p>
+    </div>
+    <div class="notice">Google is a trademark of Google LLC. KURAI APPS is not affiliated with, endorsed by or sponsored by Google LLC.</div>
+  </div>
+
+  <div data-language="ru" lang="ru" hidden>
+    <div class="hero">
+      <div class="eyebrow">KURAI / ВХОД ЧЕРЕЗ GOOGLE</div>
+      <h1>Google — Конфиденциальность и условия использования</h1>
+      <p>Этот документ описывает назначение интеграции входа через Google в KURAI APPS, обрабатываемые данные и права пользователя.</p>
+    </div>
+
+    <h2 class="sec">Конфиденциальность</h2>
+    <div class="card">
+      <h3>Назначение интеграции</h3>
+      <p>KURAI APPS позволяет безопасно войти с аккаунтом Google и использовать сайт KURAI, KURAI APPS MANAGER и API KURAI CORE под одним аккаунтом KURAI.</p>
+      <ul>
+        <li>Вход выполняется по протоколу Google OAuth 2.0 с кодом авторизации и PKCE.</li>
+        <li>Пользователь сам выбирает аккаунт в окне выбора аккаунта Google.</li>
+        <li>Аккаунт Google используется только для проверки личности; KURAI не выполняет действий от имени аккаунта.</li>
+        <li>Доступ к Gmail, Диску, Календарю, Контактам и данным Google Workspace не запрашивается.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Запрашиваемые разрешения</h3>
+      <ul>
+        <li><b>openid</b> — проверка личности и стабильный идентификатор пользователя (sub).</li>
+        <li><b>userinfo.email</b> — адрес электронной почты и статус подтверждения.</li>
+        <li><b>userinfo.profile</b> — отображаемое имя и базовая информация профиля.</li>
+      </ul>
+      <p>Другие разрешения Google API не запрашиваются.</p>
+    </div>
+    <div class="card">
+      <h3>Обрабатываемые данные</h3>
+      <ul>
+        <li><b>Данные личности:</b> идентификатор пользователя Google (sub), адрес почты, статус подтверждения, отображаемое имя.</li>
+        <li><b>Данные сеанса:</b> cookie сеанса KURAI, время создания и последней активности, имя устройства и платформа (только при сопряжении MANAGER).</li>
+        <li><b>Технические данные:</b> IP-адрес, сведения о браузере/клиенте, журналы ошибок и безопасности.</li>
+        <li><b>Токен доступа:</b> используется один раз для чтения профиля и не сохраняется. Токен обновления не запрашивается и не хранится.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Хранение и безопасность</h3>
+      <p>Запись личности хранится, пока существует аккаунт. При удалении аккаунта или отвязке Google запись удаляется безвозвратно в течение 30 дней. Весь обмен OAuth идёт по HTTPS, cookie сеанса помечены HttpOnly и Secure, токены доступа не записываются в постоянное хранилище.</p>
+    </div>
+    <div class="card">
+      <h3>Политика использования данных Google API</h3>
+      <p>Использование KURAI APPS информации, полученной из Google API, соответствует <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">Политике использования данных пользователей сервисов Google API</a>, включая требования Limited Use. Данные Google не используются для рекламы, не продаются и не передаются третьим лицам.</p>
+    </div>
+    <div class="card">
+      <h3>Передача данных</h3>
+      <p>Данные входа через Google не передаются третьим лицам. Используются только поставщики инфраструктуры, необходимые для работы сервиса (хостинг, база данных, транзакционная почта), в роли обработчиков данных.</p>
+    </div>
+
+    <h2 class="sec">Условия использования</h2>
+    <div class="card">
+      <h3>Права и обязанности пользователя</h3>
+      <ul>
+        <li>Входить только через аккаунты Google, которые вы контролируете.</li>
+        <li>В любой момент отвязать Google в разделе <a href="https://myaccount.google.com/permissions" target="_blank" rel="noreferrer">Аккаунт Google → Сторонние приложения</a>.</li>
+        <li>Запрашивать копию своих данных, их исправление и удаление.</li>
+        <li>Полностью удалить аккаунт в KURAI APPS (30 дней на восстановление).</li>
+        <li>Пользователь отвечает за безопасность аккаунта Google и своих учётных данных.</li>
+        <li>Использовать сервис в соответствии с условиями Google API и условиями KURAI.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Предоставление сервиса</h3>
+      <p>Вход через Google предоставляется независимо от сбоев на стороне Google; KURAI APPS не несёт ответственности за перерывы в работе сервисов Google. Способ входа может быть временно недоступен в зависимости от статуса проверки соответствующего приложения Google.</p>
+    </div>
+    <div class="notice">Google является товарным знаком Google LLC. KURAI APPS не связан с Google LLC, не поддерживается и не спонсируется ею.</div>
+  </div>
+</main>
+<footer>© 2026 KURAI APPS · <a href="mailto:support@kuraiapps.qd.je">support@kuraiapps.qd.je</a></footer>
+<script>(function(){var b=document.querySelectorAll('[data-lang]'),bl=document.querySelectorAll('[data-language]');function s(l){b.forEach(function(x){x.setAttribute('aria-pressed',String(x.getAttribute('data-lang')===l))});bl.forEach(function(x){x.hidden=x.getAttribute('data-language')!==l});document.documentElement.lang=l}b.forEach(function(x){x.addEventListener('click',function(){s(x.getAttribute('data-lang'))})});var q=new URLSearchParams(location.search).get('lang');s(q==='en'||q==='ru'?q:'tr')})();</script>
+</body>
+</html>
