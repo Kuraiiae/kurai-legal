@@ -1,0 +1,22 @@
+KURAI APPS — TERMS OF SERVICE
+Version: 1.0.0 (Locale: EN)
+
+Effective Date: 2026-12-13 · Rights Holder: Tufan Tekin (KURAI APPS).
+
+1. Scope & Provider
+These Terms govern use of the KURAI APPS web portal (https://kurai-meta.vercel.app), KURAI CORE API (https://kurai-core.centrals.workers.dev), KURAI Manager, desktop applications, and official verification bots (Discord, Telegram, WhatsApp). Contact: support@kuraiapps.qd.je.
+
+2. Accounts & Verification Bots
+Linked Discord, Telegram, and WhatsApp bots handle OTP login and authorized device reset flows bound to your single KURAI UID. Sending OTP spam, automating unsolicited bulk messages, or verifying accounts you do not own is strictly forbidden.
+
+3. Software License & Acceptable Use
+Proprietary code is governed by LICENSE.txt (LicenseRef-KURAI-Proprietary) and EULA.txt. Users must not exploit API endpoints, perform unauthorized scraping, forge signed license tokens, distribute malware, or infringe intellectual property.
+
+4. Payments & Cancellation
+Billing details are disclosed clearly prior to purchase through configured payment processors (e.g., Stripe). Subscriptions may be cancelled prior to renewal. See REFUND_POLICY.txt and SUBSCRIPTION_AGREEMENT.txt.
+
+5. Service Availability & Liability
+Third-party social platform outages or API policy changes may restrict connector functionality. Liability limitations apply only to the fullest extent permitted by applicable law without waiving intent, gross negligence, or mandatory consumer rights.
+
+6. Governing Law & Contact
+Contemplated primary venue is Türkiye, without prejudice to mandatory consumer protections in the user's country of residence. Legal: legal@kuraiapps.qd.je | Support: support@kuraiapps.qd.je.

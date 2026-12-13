@@ -1,0 +1,50 @@
+KURAI APPS ÖZEL YAZILIM LİSANSI (PROPRIETARY SOFTWARE LICENSE)
+Sürüm: 1.0.0
+Lisans Kimliği: LicenseRef-KURAI-Proprietary
+
+Yürürlük Tarihi: 2026-12-13 · Hak Sahibi: Tufan Tekin (KURAI APPS).
+
+Telif Hakkı © 2026 Tufan Tekin, KURAI APPS markası altında faaliyet göstermektedir. Tüm hakları saklıdır.
+
+1. Mülkiyet ve Sahiplik
+Bu yazılımın özgün kaynak kodu, derlenmiş nesne kodu, özgün tasarımları, dokümantasyonu, arayüzleri ve ilgili materyalleri KURAI APPS markası altındaki Tufan Tekin hak sahibine aittir.
+Yazılım satılmaz, yalnızca lisanslanır. Kurulum, aktivasyon, satın alma veya abonelik yoluyla kullanıcıya mülkiyet hakkı devredilmez.
+
+2. Lisans İzni
+Geçerli Son Kullanıcı Lisans Sözleşmesi (EULA) ve abonelik koşullarına bağlı olarak hak sahibi, yetkili kullanıcıya yazılımı kurma ve kullanma konusunda sınırlı, münhasır olmayan ve devredilemez bir lisans tanır.
+Ücretli özelliklere erişim için KURAI CORE üzerinden verilmiş geçerli hak sahipliği veya abonelik gerekir.
+
+3. Kısıtlamalar
+Hak sahibi tarafından yazılı izin verilmedikçe veya yürürlükteki emredici hukuk izin vermedikçe kullanıcılar şunları yapamaz:
+- Özgün/kapalı kaynak kodunu dağıtmak veya yayımlamak;
+- Yazılımı yetkisiz şekilde yeniden dağıtmak;
+- Yazılım erişimini yeniden satmak veya alt lisanslamak;
+- Ücretli hesap kimlik bilgilerini veya yazılım lisanslarını paylaşmak;
+- Kimlik doğrulama, lisanslama, bekleme süresi (cooldown) veya aktivasyon mekanizmalarını aşmaya çalışmak;
+- Yetkisiz yeniden dağıtım amacıyla yazılımı değiştirmek;
+- Telif hakkı ve mülkiyet bildirimlerini kaldırmak;
+- KURAI APPS markalarını yanıltıcı veya yetkisiz biçimde kullanmak.
+
+Bu lisanstaki hiçbir hüküm, uygulanabilir emredici hukuk kapsamında hariç tutulamayan yasal birlikte çalışabilirlik, hata giderme ve tersine mühendislik istisnalarını kısıtlamaz.
+
+4. Aktivasyon ve Cihaz Sınırları
+Ücretli uygulamalar merkezi KURAI CORE sistemi üzerinden aktivasyon gerektirebilir. Ücretli katmanlarda kullanıcı başına 1 (bir) yetkili cihaz ve aynı anda 1 (bir) aktif etkileşimli oturum kuralı ile cihaz sıfırlamasında sunucu saati üzerinden 60 dakikalık (3.600 saniyelik) bekleme süresi uygulanır.
+
+5. Güncellemeler
+Yazılım güvenlik, uyumluluk ve özellik güncellemeleri alabilir. Çevrimiçi veya abonelikli servislere güvenli erişimin sürmesi için zorunlu güncellemeler uygulanabilir.
+
+6. Üçüncü Taraf Bileşenleri
+Yazılım ayrı lisanslar altında dağıtılan açık kaynak veya üçüncü taraf bileşenler içerebilir. Bu bileşenler yalnızca kendi lisanslarına tabidir. İşbu özel lisans, yürürlükteki açık kaynak lisanslarının tanıdığı hakları ortadan kaldırmaz veya kısıtlamaz. Gerekli bildirimler ve tam lisans metinleri THIRD_PARTY_LICENSES.txt ve NOTICE.txt dosyalarında sunulur.
+
+7. Abonelik ve İade Koşulları
+Ücretli erişim satın alma öncesinde sunulan Abonelik Sözleşmesi ve İade Politikasına tabidir. Emredici tüketici hakları saklıdır.
+
+8. Sona Erme
+Lisans EULA veya kanun hükümleri gereği sona erebilir. Sona erme hâlinde yerel kullanıcı arşivlerine ve veri kurtarma araçlarına erişim hakları korunur.
+
+9. Yasal Haklar
+Emredici garanti, tüketici başvuru yolu ve yasal sorumluluk istisnaları geçerliliğini korur.
+
+10. İletişim
+Resmî Web Sitesi: https://kurai-meta.vercel.app
+Hukuk: legal@kuraiapps.qd.je | Destek: support@kuraiapps.qd.je

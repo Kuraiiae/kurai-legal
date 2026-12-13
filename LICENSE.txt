@@ -1,0 +1,64 @@
+KURAI APPS PROPRIETARY SOFTWARE LICENSE
+Version: 1.0.0
+License Identifier: LicenseRef-KURAI-Proprietary
+
+Effective Date: 2026-12-13
+
+PRE-COUNSEL NOTICE: Rights holder identity reflects verified domain registrant Tufan Tekin (KURAI APPS). Registered corporate entity / tax address fields should be appended once incorporated and counsel-reviewed.
+
+Copyright (c) 2026 Tufan Tekin, operating under the KURAI APPS brand. All rights reserved.
+
+1. Ownership
+The proprietary portions of this software, including their source code, object code, original designs, documentation, interfaces and associated materials, are owned by Tufan Tekin operating under KURAI APPS.
+The software is licensed, not sold.
+No ownership rights are transferred to the user through installation, activation, purchase or subscription.
+
+2. License Grant
+Subject to the applicable End User License Agreement and subscription conditions, the rights holder grants the authorized user a limited, non-exclusive and non-transferable license to install and use the software on authorized systems.
+Access to paid features requires a valid entitlement or subscription issued through the KURAI APPS licensing system.
+
+3. Restrictions
+Except where expressly authorized in writing by the rights holder or permitted by applicable mandatory law, users may not:
+- Distribute or publish proprietary source code;
+- Redistribute the software without written authorization;
+- Resell, rent, lease or sublicense software access;
+- Share paid account credentials or software licenses;
+- Circumvent authentication, licensing, cooldown or activation mechanisms;
+- Modify the software for unauthorized redistribution;
+- Remove proprietary copyright, trademark or ownership notices;
+- Use KURAI APPS trademarks in a misleading or unauthorized manner.
+
+Nothing in this license restricts rights that cannot lawfully be excluded under applicable law, including mandatory statutory interoperability, error-correction and reverse-engineering exceptions.
+
+4. Activation and Device Limits
+Paid software may require online or offline signed activation through KURAI CORE.
+Paid application tiers are subject to the single authorized device and single active interactive session limits governed by the Subscription Agreement and EULA, including the 60-minute (3600-second) server-clock cooldown on device resets.
+
+5. Updates
+The software may receive security updates, compatibility improvements and feature updates.
+Certain updates may be required for continued secure access to online or subscription-based services, subject to applicable law and agreed service conditions.
+
+6. Third-Party Components
+The software incorporates or invokes third-party open-source and system components distributed under separate licenses.
+Those components remain governed strictly by their respective third-party licenses.
+Nothing in this proprietary license removes, restricts or supersedes rights granted by applicable third-party open-source licenses.
+Required third-party notices and full license texts are distributed alongside the software in THIRD_PARTY_LICENSES.txt and NOTICE.txt.
+
+7. Subscription and Refund Conditions
+Paid access is governed by the Subscription Agreement and Refund Policy presented prior to purchase.
+Mandatory statutory consumer protection rights remain completely unaffected.
+
+8. Termination
+This license expires or may be terminated in accordance with the EULA, Subscription Agreement and applicable law.
+Termination does not extinguish rights, data recovery protections for locally held user files, or statutory obligations that by law survive termination.
+
+9. Statutory Rights
+Nothing in this license excludes or limits mandatory warranties, consumer remedies, statutory exceptions or liability that cannot lawfully be excluded.
+
+10. Contact
+Official Website: https://kurai-meta.vercel.app (Domain: https://kuraiapps.qd.je)
+Legal & Licensing Inquiries: legal@kuraiapps.qd.je | Technical Support: support@kuraiapps.qd.je
+
+---
+KURAI APPS — Proprietary Software
+All rights reserved.

@@ -1,0 +1,22 @@
+KURAI APPS — KULLANIM KOŞULLARI (TERMS OF SERVICE)
+Sürüm: 1.0.0 (Dil: TR)
+
+Yürürlük Tarihi: 2026-12-13 · Hak Sahibi: Tufan Tekin (KURAI APPS).
+
+1. Kapsam ve Sağlayıcı
+Bu koşullar KURAI APPS web portalı (https://kurai-meta.vercel.app), KURAI CORE API (https://kurai-core.centrals.workers.dev), KURAI Manager, masaüstü uygulamalar ve yetkili doğrulama botlarının (Discord, Telegram, WhatsApp) kullanımını düzenler. Hukuk: legal@kuraiapps.qd.je | Destek: support@kuraiapps.qd.je.
+
+2. Hesap ve Doğrulama Botları
+Telegram, Discord ve WhatsApp doğrulama botları mevcut tekil KURAI UID hesabınıza bağlı OTP girişi ve cihaz sıfırlama içindir. OTP spamı, başkasının hesabını doğrulama girişimi veya botları istenmeyen mesajlar için kullanmak yasaktır.
+
+3. Lisans ve Kabul Edilebilir Kullanım
+Özgün yazılımlar LICENSE.txt (LicenseRef-KURAI-Proprietary) ve EULA.txt kapsamındadır. API uçlarını kötüye kullanmak, lisans tokenı taklit etmek, zararlı yazılım yaymak ve fikri mülkiyet haklarını ihlal etmek yasaktır.
+
+4. Ödeme, İptal ve İade
+Fiyat, vergi ve yenileme koşulları ödeme öncesinde açıkça gösterilir. Ayrıntılar REFUND_POLICY.txt ve SUBSCRIPTION_AGREEMENT.txt belgelerindedir.
+
+5. Hizmet Sürekliliği ve Sorumluluk
+Üçüncü taraf sosyal platform API kısıtlamaları veya kesintileri bağlayıcı servisleri etkileyebilir. Emredici tüketici hakları, kast ve ağır kusur hâlleri saklıdır.
+
+6. Uygulanacak Hukuk ve İletişim
+Türkiye hukuku öngörülür; kullanıcının bulunduğu ülkedeki emredici tüketici hakları korunur. Hukuk: legal@kuraiapps.qd.je | Destek: support@kuraiapps.qd.je.

@@ -1,0 +1,23 @@
+KURAI APPS — REFUND POLICY
+Version: 1.0.0 (Locale: EN)
+
+Effective Date: 2026-12-13 · Rights Holder: Tufan Tekin (KURAI APPS). Counsel review recommended before commercial expansion.
+
+1. Voluntary Usage-Based Refund Threshold (7,200 Seconds / 2 Hours)
+For standard voluntary usage-based refunds on paid software access, KURAI APPS sets a benchmark active usage threshold of 7,200 seconds (2 hours).
+- If verified paid application usage strictly exceeds 7,200 seconds (usage > 7,200s), standard voluntary usage-based refund eligibility may terminate.
+- An exact usage measurement of 7,200 seconds (usage == 7,200s) is NOT treated as having exceeded the limit.
+
+2. Preservation of Mandatory Statutory Consumer Rights
+THIS 7,200-SECOND BENCHMARK APPLIES ONLY TO VOLUNTARY USAGE-BASED REFUNDS AND NEVER EXCLUDES OR LIMITS STATUTORY CONSUMER RIGHTS.
+You retain full mandatory refund and remedy rights regardless of elapsed seconds in the following cases:
+- Mandatory statutory withdrawal / cooling-off rights under applicable consumer protection law (unless statutory immediate digital performance conditions were validly met and consented to before performance);
+- Defective, materially non-conforming, or non-functional service that fails to operate as documented;
+- Duplicate billing, accidental double charges, or incorrect pricing/tax charges;
+- Unauthorized transactions or verified billing errors.
+
+3. No Blanket "No-Refund" Rule
+KURAI APPS does not enforce an unconditional "no-refund" policy. Requests are reviewed transparently through KURAI billing support.
+
+4. How to Submit a Request
+Send your KURAI UID and transaction reference to: refunds@kuraiapps.qd.je (or billing@kuraiapps.qd.je). Approved refunds return to the original payment method.

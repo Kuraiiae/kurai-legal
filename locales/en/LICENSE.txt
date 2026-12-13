@@ -1,0 +1,45 @@
+KURAI APPS PROPRIETARY SOFTWARE LICENSE
+Version: 1.0.0
+License Identifier: LicenseRef-KURAI-Proprietary
+
+Effective Date: 2026-12-13 · Rights Holder: Tufan Tekin (KURAI APPS). Counsel review recommended before commercial expansion.
+
+Copyright (c) 2026 Tufan Tekin, operating under the KURAI APPS brand. All rights reserved.
+
+1. Ownership
+The proprietary portions of this software, including their source code, object code, original designs, documentation, interfaces and associated materials, are owned by Tufan Tekin operating under the KURAI APPS brand.
+The software is licensed, not sold. No ownership rights are transferred through installation, activation, purchase or subscription.
+
+2. License Grant
+Subject to the EULA and subscription terms, the rights holder grants a limited, non-exclusive, non-transferable license to install and use the software. Paid features require an active entitlement or subscription.
+
+3. Restrictions
+Except where authorized in writing by the rights holder or permitted by applicable mandatory law, users may not:
+- Distribute or publish proprietary source code;
+- Redistribute or sublicense the software without authorization;
+- Share paid account credentials or license tokens;
+- Bypass authentication, licensing, cooldown or activation controls;
+- Remove copyright notices or misuse KURAI APPS trademarks.
+Statutory interoperability, backup, and reverse-engineering exceptions under mandatory law remain unaffected.
+
+4. Activation and Device Limits
+Paid applications require verification via KURAI CORE and enforce one (1) authorized device and one (1) active interactive session per user account, subject to a 60-minute (3600-second) server-clock cooldown on device resets.
+
+5. Updates
+The software may deliver security, compatibility, and feature updates. Mandatory updates may be required for continued online or subscription service access.
+
+6. Third-Party Components
+Third-party libraries and external binaries remain governed exclusively by their respective licenses. Nothing herein overrides any third-party open-source rights. Required texts appear in THIRD_PARTY_LICENSES.txt and NOTICE.txt.
+
+7. Subscription & Refunds
+Governed by the Subscription Agreement and Refund Policy. Mandatory consumer protection remedies remain intact.
+
+8. Termination
+Termination under the EULA or law does not extinguish mandatory statutory rights or local user data recovery access.
+
+9. Statutory Rights
+Nothing herein excludes non-waivable statutory warranties or consumer rights.
+
+10. Contact
+Website: https://kurai-meta.vercel.app
+Legal: legal@kuraiapps.qd.je | Support: support@kuraiapps.qd.je

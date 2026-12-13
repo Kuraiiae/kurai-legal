@@ -1,0 +1,22 @@
+KURAI APPS — ABONELİK SÖZLEŞMESİ (SUBSCRIPTION AGREEMENT)
+Sürüm: 1.0.0 (Dil: TR)
+
+Yürürlük Tarihi: 2026-12-13 · Hak Sahibi: Tufan Tekin (KURAI APPS).
+
+1. Erişim Modelleri
+KURAI CORE merkezi kataloğu şu modelleri yönetir:
+- Ücretsiz (FREE): Ücret gerektirmeyen uygulamalar.
+- Tekil Uygulama (SINGLE_APP): Belirli bir application_id için geçerli ücretli abonelik.
+- Tüm Uygulamalar Paketi (ALL_ACCESS): Merkezi katalogda tanımlı yetkili tüm uygulamaları kapsayan paket.
+
+2. Ücretlendirme, Yenileme ve İptal
+Fiyat, para birimi, vergi, dönem ve yenileme şartları satın alma öncesinde açıkça sunulur. Kullanıcı bir sonraki yenileme öncesi iptal edebilir; aktif dönem sonuna kadar haklar devam eder.
+
+3. Lisans Sona Ermesi ve Veri Kurtarma
+- Lisanslar KURAI CORE imzalı Ed25519 payload ile doğrulanır.
+- Abonelik sona erdiğinde normal ücretli özelliklere erişim kapatılır; ancak yerel arşivdeki medya dosyaları ve veritabanı kayıtları SİLİNMEZ, kullanıcı yerel yedek/kurtarma erişimini korur.
+
+4. İdari Raporlama
+Ödeme özeti satırları yetkili idari sistemlerde tutulabilir; özel sosyal mesajlar, API tokenları, OTP kodları ve kart bilgileri asla düz metin raporlara aktarılmaz.
+
+İletişim: https://kurai-meta.vercel.app | support@kuraiapps.qd.je

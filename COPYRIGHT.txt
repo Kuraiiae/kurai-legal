@@ -1,0 +1,9 @@
+Copyright (c) 2026 Tufan Tekin, operating under the KURAI APPS brand.
+All rights reserved.
+Proprietary Software — Effective Date: 2026-12-13.
+
+Rights Holder: Tufan Tekin (KURAI APPS — legal@kuraiapps.qd.je | https://kuraiapps.qd.je)
+Note: Individual domain registrant / rights holder identity verified from ecosystem records. If incorporated under a corporate entity later, replace with registered trade title and tax/registration details.
+
+Third-Party Notice:
+All third-party libraries, fonts, runtime packages and media tools remain the copyright of their respective authors and are NOT claimed under KURAI APPS copyright. See THIRD_PARTY_LICENSES.txt and NOTICE.txt distributed with each application.

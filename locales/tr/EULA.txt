@@ -1,0 +1,31 @@
+KURAI APPS — SON KULLANICI LİSANS SÖZLEŞMESİ (EULA)
+Sürüm: 1.0.0 (Dil: TR)
+Lisans Kimliği: LicenseRef-KURAI-Proprietary
+
+Yürürlük Tarihi: 2026-12-13 · Hak Sahibi: Tufan Tekin (KURAI APPS).
+
+1. Kullanım Hakkı ve Kapsam
+Bu sözleşme KURAI APPS (Telif © 2026 Tufan Tekin) kapsamında dağıtılan masaüstü yazılımların kurulum ve kullanımını düzenler.
+
+2. Hesap Gereksinimleri
+Çevrimiçi ve bağlantılı özellikler merkezi KURAI Hesabı ve tekil KURAI UID gerektirir. Bağladığınız üçüncü taraf sosyal medya/bot hesaplarının yetki ve güvenliğinden siz sorumlusunuz.
+
+3. Ücretsiz ve Ücretli Özellikler & Abonelik
+Uygulamalar KURAI CORE üzerinden Ücretsiz (FREE), Tekil Uygulama (SINGLE_APP) veya Tüm Uygulamalar (ALL_ACCESS) erişim modelleriyle sunulabilir.
+
+4. Tek Cihaz ve Eş Zamanlı Kullanım Politikası
+Abonelikli/ücretli uygulamalarda kullanıcı başına yalnızca 1 (bir) yetkili cihaz ve aynı anda en fazla 1 (bir) aktif etkileşimli oturuma izin verilir. Lisans veya hesap paylaşımı, aynı yerel ağdaki ikinci cihazda yetkisiz paylaşım ve kurulum kimliği taklidi yasaktır.
+
+5. Cihaz Sıfırlama ve 60 Dakikalık Erişim Kilidi
+Yetkili cihazınızı yönetim panelinden veya bağlı yetkili Telegram/Discord botundan kullanıcı onayı vererek kaldırabilirsiniz. Sıfırlama sonrasında yeni cihaz aktivasyonu için merkezi KURAI CORE sunucu saatine göre 60 dakikalık (3.600 saniye) zorunlu bekleme süresi uygulanır; yerel bilgisayar saatinin değiştirilmesi veya yeniden kurulum bu süreyi atlatmaz.
+
+6. Güncellemeler ve Bütünlük Doğrulaması
+Uygulamalar KURAI CORE üzerinden sürüm politikasını denetler; paket kurulumlarında SHA-256 ve Ed25519 imzalarını doğrular. Zorunlu güvenlik/uyumluluk güncellemesi yayımlandığında çevrimiçi kullanım için güncelleme gereklidir. Not: Ed25519 güncelleme imzaları dahili paket bütünlüğü içindir ve Windows Authenticode sertifikası yerine geçmez.
+
+7. Destek ve Kullanıcı Sorumlulukları
+Destek talepleri support@kuraiapps.qd.je adresinden yürütülür. Yayınlanan içeriklerin telif, müzik ticari kullanım lisansı ve ilgili sosyal medya platform kurallarına uygunluğu kullanıcının sorumluluğundadır.
+
+8. Üçüncü Taraf Lisansları ve Yasal Tüketici Hakları
+THIRD_PARTY_LICENSES.txt ve NOTICE.txt içindeki tüm üçüncü taraf lisans bildirimleri ve hakları aynen geçerlidir. Tüketicinin korunması mevzuatından doğan emredici haklar saklıdır.
+
+İletişim: https://kurai-meta.vercel.app | support@kuraiapps.qd.je

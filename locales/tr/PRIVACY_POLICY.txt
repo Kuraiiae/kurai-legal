@@ -1,0 +1,19 @@
+KURAI APPS — GİZLİLİK POLİTİKASI ÖZETİ (PRIVACY POLICY)
+Sürüm: 1.0.0 (Dil: TR)
+
+Yürürlük Tarihi: 2026-12-13 · Hak Sahibi: Tufan Tekin (KURAI APPS).
+
+1. Veri Sorumlusu ve İletişim
+Marka: KURAI APPS (Veri Sorumlusu: Tufan Tekin). İletişim: privacy@kuraiapps.qd.je.
+
+2. İşlenen Veriler
+- Merkezi Hesap Verileri: KURAI UID, doğrulanmış e-posta, kullanıcı adı, bağlı kimlik sağlayıcıları (Google, Discord, Telegram, WhatsApp OTP), abonelik ve lisans hakları.
+- Cihaz ve Güvenlik: Rastgele kurulum kimliği, cihaz aktivasyon durumu, bekleme süresi kayıtları (gizli donanım/yerel ağ taraması yapılmaz).
+- Yerel Uygulama Deposu: Medya arşivleri, taslaklar ve sosyal medya erişim belirteçleri cihaz içinde OS Credential Vault (Windows Credential Manager / Linux Secret Service) kasasında uygulama bazında izole tutulur.
+
+3. Güvenlik Sınırları
+- Özel müşteri mesajları, sosyal medya tokenları, OTP kodları ve ödeme gizli anahtarları idari Google Sheets tablolarına veya tanılama günlüklerine YAZILMAZ.
+- Ödeme kartı bilgileri doğrudan PCI-DSS uyumlu ödeme sağlayıcısında işlenir.
+
+4. Haklar ve Hesap Silme
+6698 sayılı KVKK m.11 ve uygulanabilir GDPR hakları kapsamında bilgi talep etme, düzeltme ve silme (delete-account.html veya privacy@kuraiapps.qd.je) haklarınız saklıdır.

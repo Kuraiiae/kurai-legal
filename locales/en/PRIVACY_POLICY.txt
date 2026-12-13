@@ -1,0 +1,19 @@
+KURAI APPS — PRIVACY POLICY SUMMARY
+Version: 1.0.0 (Locale: EN)
+
+Effective Date: 2026-12-13 · Rights Holder: Tufan Tekin (KURAI APPS).
+
+1. Data Controller & Contact
+Brand: KURAI APPS (Controller: Tufan Tekin). Support: privacy@kuraiapps.qd.je.
+
+2. Data Processed
+- Central Account Data: KURAI UID, verified email, username, linked OAuth/bot identifiers (Google, Discord, Telegram, WhatsApp OTP), subscription & license entitlements.
+- Device & Security Data: Random installation ID, active device binding state, cooldown timestamps (no covert hardware serial harvesting or LAN scanning).
+- Local Application Storage: Media archives, drafts, and encrypted OAuth credentials stored locally on-device in OS Credential Vault (Windows Credential Manager / Linux Secret Service).
+
+3. Operational Boundaries
+- Private social messages, media files, social OAuth tokens, OTP codes, and payment secrets are NEVER written to administrative Google Sheets or plaintext diagnostic logs.
+- Payment card numbers remain with the PCI-DSS compliant payment processor (Stripe) and are not stored by KURAI servers.
+
+4. Retention, Deletion & User Rights
+Users may exercise KVKK Article 11 and applicable GDPR rights (access, correction, deletion, objection) or request account deletion via the web portal (delete-account.html) or privacy@kuraiapps.qd.je.

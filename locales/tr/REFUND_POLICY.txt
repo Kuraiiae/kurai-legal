@@ -1,0 +1,23 @@
+KURAI APPS — İADE POLİTİKASI (REFUND POLICY)
+Sürüm: 1.0.0 (Dil: TR)
+
+Yürürlük Tarihi: 2026-12-13 · Hak Sahibi: Tufan Tekin (KURAI APPS). Ticari satış öncesinde yerel mevzuat ve hukuk müşaviri incelemesi önerilir.
+
+1. Gönüllü Kullanım Temelli Standart İade Sınırı (7.200 Saniye / 2 Saat)
+KURAI APPS, ücretli abonelik veya uygulama erişiminde gönüllü kullanım temelli standart iade değerlendirmesi için 7.200 saniyelik (2 saatlik) aktif kullanım sınırı öngörür:
+- Doğrulanmış ücretli aktif kullanım süresi 7.200 saniyeyi kesin olarak aşarsa (> 7.200 sn), standart gönüllü kullanım temelli iade koşulları sona erebilir.
+- Kullanım süresinin tam 7.200 saniye (== 7.200 sn) olması sınır aşımı olarak değerlendirilmez.
+
+2. Emredici Yasal Tüketici Haklarının Saklı Tutulması
+BU 7.200 SANİYELİK SINIR YALNIZCA GÖNÜLLÜ KULLANIM TEMELLİ İADELER İÇİNDİR VE HİÇBİR YASAL İADE HAKKINI ORTADAN KALDIRMAZ.
+Aşağıdaki hâllerde süreden bağımsız olarak tüm zorunlu tüketici haklarınız saklıdır:
+- Yürürlükteki tüketici mevzuatından doğan zorunlu cayma hakları (dijital hizmet istisnalarının kanuni ön onay şartları gerçekleşmediği sürece);
+- Ayıplı hizmet, teknik arıza nedeniyle çalışmayan veya taahhüt edilen temel işlevi sağlamayan yazılım;
+- Çift ödeme, mükerrer tahsilat veya hatalı ücretlendirme;
+- Yetkisiz işlem ve doğrulanmış faturalama hataları.
+
+3. Koşulsuz "İade Yok" Hükmü Uygulanmaz
+KURAI APPS genel ve mutlak bir "iade yapılamaz" hükmü uygulamaz.
+
+4. Başvuru Yolu
+İade taleplerinizi KURAI UID ve işlem numaranızla refunds@kuraiapps.qd.je (veya billing@kuraiapps.qd.je) adresine iletebilirsiniz. Onaylanan iadeler ödeme yapılan yönteme geri aktarılır.

@@ -1,0 +1,31 @@
+KURAI APPS — END USER LICENSE AGREEMENT (EULA)
+Version: 1.0.0 (Locale: EN)
+License Identifier: LicenseRef-KURAI-Proprietary
+
+Effective Date: 2026-12-13 · Rights Holder: Tufan Tekin (KURAI APPS).
+
+1. License & Scope
+This End User License Agreement governs your installation and use of desktop and companion software distributed under KURAI APPS (Copyright (c) 2026 Tufan Tekin).
+
+2. Account Requirements
+Use of connected features requires a registered KURAI Account and unique KURAI UID. You are responsible for maintaining the security of connected third-party credentials (such as Google, Discord, Telegram, WhatsApp, or social publishing tokens).
+
+3. Free and Paid Features & Subscriptions
+Applications may offer Free plans, Single-App subscriptions, or All-Access bundles via KURAI CORE. Pricing, tax, currency, and included features are presented prior to checkout.
+
+4. Single-Device & Simultaneous Session Policy
+For paid software tiers, access is licensed for one (1) authorized device and one (1) simultaneous active interactive session per KURAI account. Sharing credentials, transferring device leases across multiple LAN/remote devices, or spoofing installation IDs is prohibited.
+
+5. Device Reset & 60-Minute Server Cooldown
+You may remove or reset an authorized device through KURAI CORE or an authorized linked bot (Telegram/Discord) after confirmation. Following device revocation, a mandatory 60-minute (3,600-second) cooldown measured exclusively by the KURAI CORE server clock applies before a new device can be activated. Local OS clock tampering or reinstallation does not bypass this cooldown.
+
+6. Software Updates & Integrity Checks
+Applications check release policies from KURAI CORE and verify SHA-256 checksums and Ed25519 release signatures before installation via KURAI Manager. Where a mandatory security or compatibility update policy applies, continued online operation requires installing the verified update. Note: Ed25519 update signatures are internal package integrity proofs and do not constitute Windows Authenticode certificates.
+
+7. Support & User Responsibilities
+Technical support is provided at support@kuraiapps.qd.je. You must comply with all applicable platform API terms when publishing content, sending customer messages, or automating workflows. You are solely responsible for media rights, music commercial sync licenses, and accurate business disclosures.
+
+8. Third-Party Licenses & Statutory Consumer Rights
+All open-source and third-party notices in THIRD_PARTY_LICENSES.txt and NOTICE.txt remain fully effective. Mandatory statutory consumer protection, interoperability, and data protection rights in your jurisdiction remain fully preserved.
+
+Contact: https://kurai-meta.vercel.app | support@kuraiapps.qd.je

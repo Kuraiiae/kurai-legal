@@ -1,0 +1,22 @@
+KURAI APPS — SUBSCRIPTION AGREEMENT
+Version: 1.0.0 (Locale: EN)
+
+Effective Date: 2026-12-13 · Rights Holder: Tufan Tekin (KURAI APPS).
+
+1. Access Plans
+KURAI CORE centrally manages product access plans:
+- FREE: Zero-cost applications requiring valid account authentication where configured.
+- SINGLE_APP: Paid entitlement scoped to a single KURAI application ID.
+- ALL_ACCESS: Bundle entitlement covering eligible applications listed in the central KURAI catalog.
+
+2. Billing, Auto-Renewal & Cancellation
+Plan pricing, currency, taxes, billing period (monthly/annual), and auto-renewal terms are explicitly displayed on checkout prior to payment. Users may cancel prior to renewal; paid access remains active through the current paid term unless terminated under a refund or breach provision.
+
+3. Licensing, Expiry & User Data Recovery
+- Subscriptions verify via server-signed Ed25519 license payloads through KURAI CORE.
+- Upon expiration or cancellation, paid online operational features cease, but locally stored media archives and local database records are NOT deleted; local verified backup/data export remains available to the authorized user.
+
+4. Administrative Reporting
+Subscription invoices and aggregate records may be synchronized to protected administrative reports; secrets, OTPs, card credentials, and private social messages are strictly excluded.
+
+Contact: https://kurai-meta.vercel.app | support@kuraiapps.qd.je
