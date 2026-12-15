@@ -18,3 +18,9 @@ keystore.properties
 *secrets*
 credentials.json
 signing-private/
+
+# Block re-adding private material moved out of this public repo (see KURAI-OZEL archive on maintainer machine)
+docs/
+compliance/
+scripts/
+LICENSE_METADATA.json

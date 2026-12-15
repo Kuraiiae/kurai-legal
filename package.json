@@ -2,12 +2,5 @@
   "name": "kurai-legal",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
-  "scripts": {
-    "audit-licenses": "node scripts/audit-licenses.mjs",
-    "generate-notices": "node scripts/generate-notices.mjs",
-    "sync-legal-files": "node scripts/sync-legal-files.mjs",
-    "sync-legal-files:dry-run": "node scripts/sync-legal-files.mjs --dry-run",
-    "verify-release": "node scripts/verify-release.mjs"
-  }
+  "type": "module"
 }
